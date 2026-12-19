@@ -36,7 +36,7 @@
 <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
 <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
 <symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V2M7 7l5-5 5 5M5 10H3v11h18V10h-2"/></symbol>
-<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
 </svg>
 <header>
@@ -104,7 +104,7 @@
   <p class="desk">在电脑上进入完整模型，按 G 步行，按 V 自由飞行。首次载入约 80 MB，建议使用桌面版 Chrome 或 Safari。</p>
   <p class="palm">点开图片，左右滑动切换视角。用电脑打开本页，还能在 3D 中步行和飞行。</p>
   <a class="pill glass desk" href="walk.html?view=arc" target="_blank" rel="noopener"><svg><use href="#cube"/></svg>进入 3D <svg><use href="#out"/></svg></a>
-  <button class="pill glass palm" id="sendDesk"><svg><use href="#copy"/></svg>复制链接</button>
+  <button class="pill glass palm" id="sendDesk"><svg><use href="#copyIcon"/></svg>复制链接</button>
  </div>
  </div>
 </section>
@@ -153,7 +153,7 @@
 <div class="qrLine"><img src="qr.svg" alt="扫码打开分享页" width="144" height="144" loading="lazy">
 <p>用手机扫一扫，<br>或复制下方链接分享。<br><span>The Interlace · V1.4</span></p></div>
 <textarea readonly id="shareLink" rows="2" spellcheck="false" aria-label="分享页地址">https://winj92011.github.io/interlace-light/home/</textarea>
-<div class="actions"><button class="pill lime" id="copy"><svg><use href="#copy"/></svg>复制链接</button>
+<div class="actions"><button class="pill lime" id="copy"><svg><use href="#copyIcon"/></svg>复制链接</button>
 <button class="pill glass" id="native" hidden><svg><use href="#upload"/></svg>系统分享</button></div>
 </dialog>
 <div role="status" id="notice"></div>
