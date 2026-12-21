@@ -54,3 +54,116 @@ footer{padding:35px 0 40px}.credits p{font-size:12px}.credits .brand{font-size:2
 @media(max-height:560px) and (orientation:landscape){.modalBody{padding:5px 0;width:96%}.canvasWrap{margin:0}.modalBar{position:absolute;inset:8px 12px auto auto;z-index:5}.modalBar span,.caption{display:none}.hero{height:auto;min-height:470px}.heroText{padding:60px 0 100px}.heroText p{margin:15px 0}.heroText h1{font-size:52px;margin-top:12px}.enHero{font-size:27px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:0s!important;animation:none!important}}
 
+
+/* Keep both locales discoverable without crowding the phone header. */
+.utilities,.language{display:flex;align-items:center}
+.utilities{gap:clamp(16px,1.65vw,28px)}
+.language{font:580 13px/1.2 var(--sans);gap:5px}
+.language a{display:grid;place-items:center;height:38px;min-width:33px;color:#557268;position:relative;white-space:nowrap}
+.language a[aria-current=page]{color:var(--ink);font-weight:700}
+.language a[aria-current=page]:after{content:"";position:absolute;bottom:2px;left:5px;right:5px;height:2px;border-radius:1em;background:#31725b}
+.language a:hover{color:var(--ink)}
+html[lang=en] .enHero{display:none}
+html[lang=en] .heroText{width:min(75%,875px)}
+html[lang=en] h1{font:normal clamp(72px,7.3vw,136px)/1.02 var(--serif);letter-spacing:-.065em;margin:25px 0 0 -.035em;text-wrap:balance}
+html[lang=en] .heroText p{font-size:clamp(16px,1.32vw,24px);line-height:1.55;letter-spacing:.006em;margin:25px 0 32px;font-weight:430;max-width:34em}
+html[lang=en] .hero:after{background:linear-gradient(95deg,#07211bba 0%,#061d1978 33%,#031f1700 69%),linear-gradient(0deg,#051d19bd 0%,#091f1500 35%)}
+html[lang=en] h2{font-weight:400;letter-spacing:-.038em;font-size:clamp(39px,3.65vw,70px);line-height:1.1}
+html[lang=en] :is(nav,.slideCtrls strong,.pill,.share){letter-spacing:0}
+html[lang=en] nav{font-weight:540;font-size:15px}
+html[lang=en] .where h3{line-height:1.2;font-weight:600;letter-spacing:-.015em}
+html[lang=en] .strip button{font-size:clamp(11px,.94vw,15px);white-space:normal;align-self:start;line-height:1.35;letter-spacing:0;overflow-wrap:normal}
+html[lang=en] .strip button[aria-pressed=true]{font-weight:600}
+html[lang=en] #plan text{font-size:7.4px}
+html[lang=en] .sectionHead p{max-width:34em}
+html[lang=en] .gallery strong{font-weight:550;letter-spacing:-.01em}
+html[lang=en] .gallery span{font-size:14px}
+html[lang=en] #pairs button{font-size:clamp(12px,.91vw,16px);padding:9px 4px;line-height:1.25}
+html[lang=en] .pairPanel p,html[lang=en] .caption p,html[lang=en] .atlasFoot p,html[lang=en] .credits p,html[lang=en] .sectionHead p{line-height:1.57}
+html[lang=en] .pairPanel h3,html[lang=en] .caption h3,html[lang=en] #sharing h3{font-weight:400;letter-spacing:-.025em;line-height:1.28}
+html[lang=en] .caption p{max-width:60em}
+html[lang=en] #sharing h3{font-size:27px}
+html[lang=en] .atlasFoot p{max-width:48em}
+html[lang=en] #sharing .pill{padding:0 12px;gap:7px}
+html[lang=en] .credits a.brand{font-size:29px}
+html[lang=en] .qrLine p{line-height:1.5}
+html[lang=en] .caption .pill{min-height:44px;padding:0 16px}
+html[lang=en] .filters button{letter-spacing:.005em}
+#movie::cue{font-family:-apple-system,system-ui,sans-serif;line-height:1.34;background:rgba(6,26,22,.78);color:white}
+@media(min-width:921px) and (max-width:1160px){
+ html[lang=en] .pairPanel p{min-height:0}
+ html[lang=en] .where h3{font-size:16px}
+ html[lang=en] .pill{padding:0 18px}
+ html[lang=en] .sectionHead p{max-width:46%}
+}
+@media(max-width:980px){
+ .bar,.utilities{gap:15px}.bar nav{gap:16px}
+ html[lang=en] .bar nav{font-size:14px}
+ html[lang=en] .sectionHead p{max-width:46%}
+ html[lang=en] h2{font-size:35px}
+ html[lang=en] .heroText{width:min(84%,690px)}
+ html[lang=en] .heroText p{font-size:17px}
+}
+@media(max-width:815px){
+ .bar nav{display:none}.utilities{margin-left:auto}
+ .share{gap:7px}
+ html[lang=en] .sectionHead p{max-width:100%}
+}
+@media(max-width:740px){
+ html[lang=en] .hero:after{background:linear-gradient(0deg,#041d19f5 0%,#071e1aa8 40%,#071e190c 79%),linear-gradient(90deg,#03161330,transparent)}
+ html[lang=en] .heroText{width:100%;padding-bottom:97px}
+ html[lang=en] h1{font-size:clamp(59px,12vw,86px);letter-spacing:-.05em;margin:18px 0 0 -.03em;line-height:.99;max-width:95%}
+ html[lang=en] .heroText p{font-size:16px;line-height:1.45;margin:18px 0 23px;max-width:27em}
+ html[lang=en] h2{font-size:clamp(31px,7.5vw,40px)}
+ html[lang=en] .heroText .pill{padding:0 15px;font-size:14px}
+ html[lang=en] .strip button{font-size:13px}
+ html[lang=en] .filters{display:flex;overflow:auto;gap:7px;scrollbar-width:none;margin:0 calc(-1 * var(--gutter)) 19px;padding:0 var(--gutter)}
+ html[lang=en] .filters button{font-size:13px;padding:8px 12px}
+ html[lang=en] .gallery span{font-size:12px;line-height:1.25}
+ html[lang=en] .gallery strong{margin-bottom:4px;font-size:15px}
+ html[lang=en] .where h3{font-size:16px}
+ html[lang=en] .pairPanel p{font-size:14px}
+ html[lang=en] .pairPanel h3{font-size:24px}
+ html[lang=en] .pairPanel #pairs button{font-size:13px;min-height:40px;white-space:normal}
+ html[lang=en] .caption h3{font-size:25px}
+ html[lang=en] .sectionHead{gap:13px}
+ html[lang=en] .footLine a{font-size:13px}
+ html[lang=en] #sharing .pill{font-size:13px}
+ .language{font-size:12px;gap:2px}
+}
+@media(max-width:540px){
+ .utilities{gap:13px}
+ .bar{gap:12px}
+ .share{padding:0;width:37px;height:37px;justify-content:center}
+ .share svg{width:17px;height:17px}.bar .share span{display:none}
+ html[lang=en] h1{font-size:clamp(63px,16.6vw,82px);max-width:5.55em;text-wrap:initial}
+ html[lang=en] .heroText p{max-width:23em}
+ html[lang=en] .heroText p br{display:none}
+ html[lang=en] .filters{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:1px var(--gutter)}
+ html[lang=en] .filters button{padding:9px 4px;font-size:clamp(11px,3.06vw,14px)}
+}
+@media(max-width:375px){
+ .bar .brand{gap:6px;font-size:21px}.bar .brand svg{width:24px}
+ .utilities{gap:6px}.bar{gap:5px}.language a{min-width:31px}
+ .share{width:34px;height:34px}
+ html[lang=en] .heroText .pill{font-size:13px;padding:0 12px}
+ html[lang=en] .heroText p{font-size:15px}
+ html[lang=en] .heroText h1{font-size:57px}
+ html[lang=en] .filters{grid-template-columns:1fr 1fr}.filters button{min-height:37px}
+ html[lang=en] .pairPanel #pairs{grid-template-columns:repeat(2,1fr)}
+ html[lang=en] .pairPanel #pairs button{font-size:12px}
+ html[lang=en] #sharing .pill{padding:0 10px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ html[lang=en] .heroText h1{max-width:100%;font-size:55px}
+ html[lang=en] .heroText p{margin:18px 0}
+}
+/* Display each QR module at an integral number of CSS pixels. */
+.qrLine img{width:164px;height:164px;flex:none}
+@media(max-width:419px){.qrLine img{width:123px;height:123px}}
+
+#captions{font:650 12px var(--sans);letter-spacing:.035em;min-height:31px;line-height:1;padding:7px 13px;text-decoration:underline;text-underline-offset:3px}
+#captions:disabled{opacity:.32;pointer-events:none}
+html[lang=en] h2{text-wrap:balance}
+@media(max-width:360px){.seg button{padding:6px 11px}#captions{padding:0 10px}}
+

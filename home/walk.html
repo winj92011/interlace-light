@@ -21,7 +21,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
  -->
-<html lang="zh-Hans"><head><meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23112328'/%3E%3Cg fill='none' stroke='%23ffe2ae' stroke-width='2'%3E%3Cpath d='M4 11l16-6 8 3v4l-16 6-8-3zm0 10 16-6 8 3v4l-16 6-8-3z'/%3E%3C/g%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Interlace · 回家的路　V1.4</title>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23112328'/%3E%3Cg fill='none' stroke='%23ffe2ae' stroke-width='2'%3E%3Cpath d='M4 11l16-6 8 3v4l-16 6-8-3zm0 10 16-6 8 3v4l-16 6-8-3z'/%3E%3C/g%3E%3C/svg%3E"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Interlace · The Way Home V1.4</title>
 <style>
 :root{--paper:rgba(249,248,241,.93);--ink:#1e3934;--faint:#51685f;--accent:#efb364;--green:#284d43;--line:#b4c1b6;--m:clamp(12px,2vw,30px)}*{box-sizing:border-box}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif;color:var(--ink);user-select:none;background:#e3e8e2;overflow:hidden}button,select,input{font:inherit;color:inherit;cursor:pointer}button,select{appearance:none;background:transparent;border:0;border-radius:25px;padding:9px 14px;white-space:nowrap;transition:background .18s,color .18s}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #c45d24}button:hover,select:hover{background:#163f3216}button.current,.current:hover{color:#fff;background:var(--green)}button:active{transform:scale(.97)}button:disabled{opacity:.45;cursor:default}button svg{vertical-align:middle}input{accent-color:var(--green);min-width:0}input[type=range]{margin:0;height:18px;flex:1}select{padding-right:25px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-repeat:no-repeat}canvas#scene{position:fixed;inset:0;touch-action:none;cursor:grab;width:100%;height:100%;display:block;outline:0}canvas#scene:active{cursor:grabbing}
 header,footer,.menu,.corner,#focusname,#load,#joystick{position:fixed;z-index:3}.glass,.menu{background:var(--paper);backdrop-filter:blur(20px);box-shadow:0 4px 20px #1b281c16,0 1px 0 #fff8 inset}
@@ -762,207 +762,293 @@ body.inspect #compareViews10 button{flex:none;padding-left:clamp(6px,.9vw,15px);
 .headline10[role=link]{cursor:pointer;pointer-events:auto!important}.headline10[role=link]:focus-visible{outline:2px solid #defab6;outline-offset:5px}.headline10[role=link]:hover{opacity:.88}
 #source10 .centerOnly{border-radius:30px}
 @media(max-width:1040px){body.v13 #citation13{display:block;font-size:8px;opacity:.84;bottom:3px;right:10px;left:auto}}
+</style><link rel="alternate" hreflang="zh-Hans" href="walk-zh.html"><style>#switch14,#loadLocale{color:#fff;font:600 13px/1 -apple-system,system-ui,sans-serif;letter-spacing:.01em}
+#switch14{display:flex;align-items:center;justify-content:center;border-radius:32px;padding:0 15px;height:43px;white-space:nowrap;pointer-events:auto;text-decoration:none;background:#142927de;border:1px solid #ffffff50;box-shadow:0 3px 15px #020d1426}
+#switch14:hover,#switch14:focus-visible{background:#d8f6d9;color:#15251f}
+#load .launchShare{position:relative}#load #loadLocale{position:absolute;top:-10px;right:0;line-height:30px;margin:0;padding:0 13px}
+html[lang=en] :is(#english13,.headGroup13 small){display:none!important}
+html[lang=en] .headline10 span{font-size:9px;letter-spacing:.13em}
+html[lang=en] .v13 .tools10{gap:8px}
+html[lang=en] .v13 #shots10 button span{font-size:clamp(10px,.81vw,14px);letter-spacing:0;line-height:1.16;overflow-wrap:normal;white-space:normal}
+html[lang=en] .v13 #shots10 button{padding-left:7px;padding-right:4px}
+html[lang=en] .v13 #nav button{letter-spacing:0}
+html[lang=en] .v13 .tools10 :is(#inspect10,#studioEnter13){padding-inline:13px}
+html[lang=en] #infoMenu,html[lang=en] #explanation13{line-height:1.56}
+html[lang=en] #infoMenu{width:min(465px,88vw)}
+html[lang=en] #why13{font-size:13px;line-height:1.5}
+html[lang=en] #compareViews10 button{padding-inline:11px}
+@media(max-width:1349px){
+ html[lang=en] .v13 header{padding-inline:0}
+ html[lang=en] .v13 .tools10{gap:6px}
+ html[lang=en] .v13 .tools10 :is(#inspect10,#studioEnter13){font-size:12px;padding:0 12px;gap:5px}
+ html[lang=en] .v13 .headline10 b{font-size:24px}
+ html[lang=en] .v13 .headline10 span{font-size:8px}
+ html[lang=en] .v13 #nav button{font-size:13px;padding-inline:14px}
+ #switch14{padding:0 11px;font-size:12px}
+}
+@media(max-width:1180px){
+ html[lang=en] .v13 .tools10 :is(#inspect10,#studioEnter13) svg{display:none}
+ html[lang=en] .v13 .headline10 svg{display:none}
+ html[lang=en] .v13 .tools10 :is(#inspect10,#studioEnter13){font-size:12px;padding:0 10px}
+ html[lang=en] .v13 #nav button{font-size:12px;padding-inline:10px}
+ html[lang=en] .v13 .headline10 b{font-size:22px}
+ html[lang=en] .v13 .headline10 span{font-size:8px;letter-spacing:.04em}
+}
+@media(max-width:1060px){html[lang=en] .v13 .tools10 :is(#inspect10,#studioEnter13){font-size:11px;padding:0 8px}html[lang=en] .v13 .tools10 .ic{width:30px}html[lang=en] #switch14{height:38px}}
+
+
+#routeLocale{color:#fff;pointer-events:auto;cursor:pointer;display:flex;align-items:center;padding:0 13px;min-height:34px;border-radius:28px;text-decoration:none;font:550 13px/1 system-ui,sans-serif}
+#routeLocale:hover,#routeLocale:focus-visible{background:#dcf2dc2d}
+/* Long English names use the full width below the plan. */
+html[lang=en] .v13 #viewsMenu .atlas14{grid-template-columns:minmax(0,39%) 1fr;gap:12px 16px;align-items:center}
+html[lang=en] #viewsMenu #base14{display:contents}
+html[lang=en] #viewsMenu #map{width:100%;grid-column:1;grid-row:1}
+html[lang=en] #viewsMenu #dest{grid-column:2;grid-row:1;grid-template-columns:1fr 1fr;gap:6px}
+html[lang=en] #viewsMenu #dest button{height:55px;gap:8px;white-space:normal}
+html[lang=en] #viewsMenu #dest b{font-size:13px}
+html[lang=en] #viewsMenu #dest img{height:45px;width:64px}
+html[lang=en] #viewsMenu #extras14{grid-column:1/-1;grid-row:2;grid-template-columns:repeat(6,minmax(0,1fr));margin:0;gap:5px}
+html[lang=en] #viewsMenu #extras14 button:nth-child(n){grid-column:span 1;font-size:12px;line-height:1.12;white-space:normal;min-height:34px;height:auto;display:flex;justify-content:center;align-items:center;padding:3px 5px;text-align:center}
+@media(max-width:900px){html[lang=en] #viewsMenu #extras14 button:last-child:nth-child(6n+1){grid-column:span 2}}
+html[lang=en] #viewsMenu #passages{flex-wrap:wrap}
+html[lang=en] #deck11 .flightHint11{left:calc(50% - 90px);gap:10px;font-size:11px}
+html[lang=en] #deck11 .flightHint11 kbd{font-size:10px;padding:3px 4px}
+html[lang=en] #work13 .headGroup13 strong{padding-right:14px;letter-spacing:0}
+html[lang=en] .v13 #shots10 button span{line-height:1.12;font-weight:520}
+@media(max-width:1349px) and (min-width:1191px){
+ html[lang=en] #deck11 .flightHint11{left:calc(50% - 113px);gap:8px;max-width:41vw;white-space:normal;flex-wrap:wrap}
+}
+@media(max-width:1150px) and (min-width:923px){
+ html[lang=en] .v13 #shots10 button{width:6.05vw;padding-left:4px;padding-right:2px}
+ html[lang=en] .v13 #shots10{gap:6px}
+ html[lang=en] .v13 #shots10 button span{font:500 9.8px/1.12 -apple-system,system-ui,sans-serif}
+}
+@media(max-width:900px){
+ html[lang=en] .v13 #viewsMenu .atlas14{grid-template-columns:minmax(0,33%) 1fr}
+ html[lang=en] #viewsMenu #extras14{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:675px){
+ html[lang=en] .v13 #viewsMenu .atlas14{display:flex;flex-direction:column}
+ html[lang=en] #viewsMenu #map{width:min(320px,100%)}
+ html[lang=en] #viewsMenu #dest,html[lang=en] #viewsMenu #extras14{width:100%}
+ html[lang=en] #viewsMenu #extras14{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html[lang=en] #viewsMenu #dest button{font-size:11px}
+ html[lang=en] #viewsMenu #dest img{width:39px}
+}
+
+
+@media(min-width:901px){
+ html[lang=en] #viewsMenu #extras14{grid-template-columns:repeat(20,minmax(0,1fr))}
+ html[lang=en] #viewsMenu #extras14 button:nth-child(n){grid-column:span 4}
+ html[lang=en] #viewsMenu #extras14 button:nth-last-child(-n+4){grid-column:span 5}
+}
+@media(max-width:1060px) and (min-width:885px){
+ html[lang=en] #deck11 .flightHint11{grid-template-columns:repeat(2,max-content);left:calc(50% - 123px);bottom:calc(var(--edge) + 11px);gap:13px}
+}
+@media(max-width:884px){
+ html[lang=en] #deck11 .flightHint11{display:none}
+}
 </style></head>
 <body class="v13">
 <div id="stash13" hidden>
- <button id="film13" title="播放庭院短片 · 36 秒"><svg viewBox="0 0 20 20" class="play13" aria-hidden="true"><path d="M5.5 4.18a1 1 0 011.5-.87l10 5.83a1 1 0 010 1.72L7 16.69a1 1 0 01-1.5-.87z" fill="currentColor" stroke="none"/></svg>庭院短片<span>00:36</span></button>
- <button id="studioEnter13" title="保存机位、调焦或编排航线 · K"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M13.1 2.6l5.4 9.2M20.8 8.4H10.6M19.2 18.1l-5.4-9.7M10.9 21.4l-5.4-9.2M3.2 15.6h10.2M4.8 5.9l5.4 9.7"/></svg>镜头工坊</button>
+ <button id="film13" title="Play the 36-second courtyard film"><svg viewBox="0 0 20 20" class="play13" aria-hidden="true"><path d="M5.5 4.18a1 1 0 011.5-.87l10 5.83a1 1 0 010 1.72L7 16.69a1 1 0 01-1.5-.87z" fill="currentColor" stroke="none"/></svg>Courtyard film<span>00:36</span></button>
+ <button id="studioEnter13" title="Save a view, focus the lens or plan a flight · K"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M13.1 2.6l5.4 9.2M20.8 8.4H10.6M19.2 18.1l-5.4-9.7M10.9 21.4l-5.4-9.2M3.2 15.6h10.2M4.8 5.9l5.4 9.7"/></svg>Camera Studio</button>
  <div class="pick13">
   <div class="index13"><b id="step13">01</b><i></i><span>09</span></div>
-  <span class="name13" id="title13">空中庭院</span><em id="english13">Sky courts</em>
-  <button id="explain13" title="查看这个机位的参考依据" aria-expanded="false" aria-controls="explanation13"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6v.6"/></svg></button>
+  <span class="name13" id="title13">Sky Courts</span><em id="english13">Sky courts</em>
+  <button id="explain13" title="How this view was reconstructed" aria-expanded="false" aria-controls="explanation13"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6v.6"/></svg></button>
   <i class="line13"></i>
-  <button id="revision13" title="在相同机位切换 V1.2 与 V1.4 · X" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="4" width="14.8" height="12" rx="2"/><path d="M10 2v16M13.6 7l2 3-2 3M6.4 7l-2 3 2 3"/></svg><span>比对 V1.2</span></button>
+  <button id="revision13" title="Compare V1.2 and V1.4 from this view · X" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="4" width="14.8" height="12" rx="2"/><path d="M10 2v16M13.6 7l2 3-2 3M6.4 7l-2 3 2 3"/></svg><span>Compare V1.2</span></button>
  </div>
  <div id="timeTools13"></div>
  <div id="classics13"></div>
 </div>
-<aside id="explanation13" hidden aria-label="当前机位说明" class="panel13">
- <button aria-label="收起" id="dismiss13">×</button>
+<aside id="explanation13" hidden aria-label="About this view" class="panel13">
+ <button aria-label="Collapse" id="dismiss13">×</button>
  <small id="where13"></small><h2 id="what13"></h2><p id="why13"></p>
- <button id="sight13" hidden>切到复拍视角</button>
- <button id="footGo13" hidden>在这里步行　G</button>
- <button id="corresponding13">对比同一机位 ↗</button>
+ <button id="sight13" hidden>Match reference view</button>
+ <button id="footGo13" hidden>Walk here · G</button>
+ <button id="corresponding13">Compare this view ↗</button>
 </aside>
 <div id="citation13"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></div>
-<div id="previous13" hidden>V1.2　旧模型　·　按 X 返回</div>
+<div id="previous13" hidden>V1.2 · Earlier model · X to return</div>
 <aside id="foot13" hidden>
- <div><span id="labelFoot13"></span><button id="miniClose13" title="展开或收起步行图" aria-expanded="true">−</button></div>
- <canvas id="miniplan13" width="392" height="346" aria-label="步行示意图，黄色圆点为当前位置，扇形指向前方"></canvas>
- <span>WASD 走动　·　拖动环顾</span>
- <button id="footBack13">返回机位　G</button>
+ <div><span id="labelFoot13"></span><button id="miniClose13" title="Expand or collapse the walking map" aria-expanded="true">−</button></div>
+ <canvas id="miniplan13" width="392" height="346" aria-label="Walking map. The yellow dot marks your position. The fan shows which way you face."></canvas>
+ <span>WASD to move · Drag to look around</span>
+ <button id="footBack13">Back to view · G</button>
 </aside>
-<div id="work13" hidden aria-label="镜头工坊">
- <img id="fieldShot13" draggable="false" alt="本地参考照片" hidden>
+<div id="work13" hidden aria-label="Camera Studio">
+ <img id="fieldShot13" draggable="false" alt="Local reference photo" hidden>
  <div id="fieldRule13" hidden aria-hidden="true"></div>
  <div class="workhead13">
-  <div class="headGroup13"><button id="exitWork13" title="返回上个视角 · Esc"><span>‹</span> 返回</button><i></i><strong>镜头工坊</strong><small>CAMERA</small></div>
+  <div class="headGroup13"><button id="exitWork13" title="Return to previous view · Esc"><span>‹</span> Back</button><i></i><strong>Camera Studio</strong><small>CAMERA</small></div>
   <div class="headGroup13">
-   <button id="hideWork13" title="切换纯净画面 · H">隐藏界面</button>
-   <button id="insertShot13" title="与这台电脑上的照片叠看，照片只在当前窗口显示" aria-pressed="false">实拍叠看</button>
+   <button id="hideWork13" title="Toggle clean view · H">Hide controls</button>
+   <button id="insertShot13" title="Compare a photo from this computer. It stays in this window." aria-pressed="false">Photo overlay</button>
    <input id="fieldFile13" type="file" hidden accept="image/jpeg,image/png,image/webp,image/avif">
-   <button id="file13" title="导入机位与航线">导入</button>
+   <button id="file13" title="Import views and flight paths">Import</button>
    <input id="fileInput13" type="file" hidden accept="application/json,.json">
-   <button id="archive13" title="导出我的机位与全部航线为 JSON">导出工程</button>
-   <button id="snap13" class="bright13" title="导出无界面高清 PNG · Shift P">高清存图</button>
+   <button id="archive13" title="Export views and all flight paths as JSON">Export project</button>
+   <button id="snap13" class="bright13" title="Save a high-resolution PNG without controls · Shift P">Save HD</button>
   </div>
  </div>
- <button id="backWork13" title="恢复界面 · H">显示工坊</button>
+ <button id="backWork13" title="Show controls · H">Show studio</button>
  <div id="waist13">
   <span id="flightRead13" class="flightRead13"></span>
-  <span class="how13">W A S D 移动　·　Q E 升降　·　拖动转向　·　滚轮变焦</span>
+  <span class="how13">WASD to move · Q / E down and up · Drag to turn · Scroll to zoom</span>
  </div>
  <div id="finder13"><b></b></div>
- <section id="fieldTools13" aria-label="实拍叠看" hidden>
-  <div class="fieldline13" style="margin-bottom:11px"><b>实拍叠看</b><span class="accent13">图宽 <output id="plateLens13"></output></span><button id="removeField13">移除照片</button></div>
-  <label class="fieldline13" for="fieldMix13"><span id="fieldName13">照片透明度</span><output id="fieldValue13"></output></label>
+ <section id="fieldTools13" aria-label="Photo overlay" hidden>
+  <div class="fieldline13" style="margin-bottom:11px"><b>Photo overlay</b><span class="accent13">Width <output id="plateLens13"></output></span><button id="removeField13">Remove photo</button></div>
+  <label class="fieldline13" for="fieldMix13"><span id="fieldName13">Photo opacity</span><output id="fieldValue13"></output></label>
   <input class="scale13" id="fieldMix13" type="range" min="0" max="100" value="43">
-  <div class="fieldline13"><label for="fieldRoll13">机身倾角</label><button id="resetField13">回正</button><output id="fieldAngle13" style="margin-left:auto"></output></div>
-  <input class="scale13" id="fieldRoll13" aria-label="机身倾角" type="range" min="-25" max="25" step=".05" value="0">
-  <div class="fieldline13"><button id="blinkField13">只看模型 B</button><button id="splitField13">改成划屏</button><button id="sizeField13">齐宽</button></div>
-  <div class="fieldnote13">拖动镜头对准楼角，滚轮调整远近。<br>照片留在本机，存图和导出都只保留模型。</div>
+  <div class="fieldline13"><label for="fieldRoll13">Roll</label><button id="resetField13">Level</button><output id="fieldAngle13" style="margin-left:auto"></output></div>
+  <input class="scale13" id="fieldRoll13" aria-label="Roll" type="range" min="-25" max="25" step=".05" value="0">
+  <div class="fieldline13"><button id="blinkField13">Model only · B</button><button id="splitField13">Split view</button><button id="sizeField13">Fit width</button></div>
+  <div class="fieldnote13">Drag to align the camera with a corner. Scroll to zoom.<br>The photo stays on your device. Saved images and exports contain the model only.</div>
  </section>
  <div class="workside13">
   <div class="sideBody13">
-   <div class="sideHeading13"><span>镜头参数</span><button id="resetLens13" aria-label="复位镜头参数">复位</button></div>
-   <label class="setting13" for="lens13"><span>焦距</span><output id="focalRead13">24 mm</output></label>
+   <div class="sideHeading13"><span>Lens</span><button id="resetLens13" aria-label="Reset lens">Reset</button></div>
+   <label class="setting13" for="lens13"><span>Focal length</span><output id="focalRead13">24 mm</output></label>
    <input class="scale13" id="lens13" type="range" min="13" max="88" step=".1" value="22">
    <div id="stops13"><button data-mm="16">16</button><button data-mm="24">24</button><button data-mm="35">35</button><button data-mm="50">50</button><button data-mm="85">85</button></div>
-   <div class="switchline13"><label for="dof13">模拟景深</label><input type="checkbox" role="switch" id="dof13"></div>
+   <div class="switchline13"><label for="dof13">Depth of field</label><input type="checkbox" role="switch" id="dof13"></div>
    <div id="focusControls13">
-    <label class="setting13" for="iris13">光圈<output id="irisRead13">f/3.2</output></label>
+    <label class="setting13" for="iris13">Aperture<output id="irisRead13">f/3.2</output></label>
     <input class="scale13" id="iris13" type="range" min="1.2" max="16" step=".1" value="3.2">
-    <label class="setting13" for="range13">对焦距离<output id="rangeRead13">24 m</output></label>
+    <label class="setting13" for="range13">Focus distance<output id="rangeRead13">24 m</output></label>
     <input class="scale13" id="range13" type="range" min="0" max="1000" step="1" value="660">
    </div>
-   <button id="selectFocus13" aria-pressed="false" title="再点击场景中的实体"><svg viewBox="0 0 20 20"><path d="M3 7V3h4m6 0h4v4m0 6v4h-4M7 17H3v-4"/><circle cx="10" cy="10" r="3"/></svg><span>点选对焦</span></button>
+   <button id="selectFocus13" aria-pressed="false" title="Then select an object in the scene"><svg viewBox="0 0 20 20"><path d="M3 7V3h4m6 0h4v4m0 6v4h-4M7 17H3v-4"/><circle cx="10" cy="10" r="3"/></svg><span>Pick focus</span></button>
    <details id="sunBlock13">
-    <summary>时间与天气<span id="sunRead13"></span></summary>
-    <input class="scale13" type="range" min="0" max="1439" step="1" id="sun13" aria-label="新加坡时间">
-    <div class="twins13"><input id="date13" type="date" min="2000-01-01" max="2099-12-31" aria-label="日期"><select id="climate13" aria-label="天气"></select></div>
+    <summary>Time and weather<span id="sunRead13"></span></summary>
+    <input class="scale13" type="range" min="0" max="1439" step="1" id="sun13" aria-label="Singapore time">
+    <div class="twins13"><input id="date13" type="date" min="2000-01-01" max="2099-12-31" aria-label="Date"><select id="climate13" aria-label="Weather"></select></div>
    </details>
   </div>
   <div class="sideBody13 library13">
-   <div class="sideHeading13"><span>我的机位 <small id="shotCount13"></small></span><button id="store13" class="bright13" title="保存当前镜头 · N">＋ 保存机位</button></div>
-   <div class="twins13"><input id="name13" maxlength="32" placeholder="给这个位置起个名字" aria-label="机位名称" autocomplete="off"></div>
+   <div class="sideHeading13"><span>My views <small id="shotCount13"></small></span><button id="store13" class="bright13" title="Save this view · N">+ Save view</button></div>
+   <div class="twins13"><input id="name13" maxlength="32" placeholder="Give this view a name" aria-label="View name" autocomplete="off"></div>
    <div id="saved13"></div>
-   <p id="local13">保存在当前浏览器，换设备前请导出工程。</p>
+   <p id="local13">Saved in this browser. Export your project before switching devices.</p>
   </div>
  </div>
  <div class="timeline13">
   <div class="barhead13">
-   <b>航线</b>
-   <select id="sequence13" aria-label="选择航线"></select>
-   <button id="create13" title="新建一条空航线">新建</button>
-   <button id="rename13">改名</button><button id="deleteRoute13">删除</button>
-   <select id="pickPath13" title="用短片的镜头新建可编辑航线" aria-label="复制短片中的航线"></select>
+   <b>Flight path</b>
+   <select id="sequence13" aria-label="Select path"></select>
+   <button id="create13" title="Create an empty flight path">New</button>
+   <button id="rename13">Rename</button><button id="deleteRoute13">Delete</button>
+   <select id="pickPath13" title="Create an editable path from the film" aria-label="Copy the film path"></select>
    <div class="push13"></div>
-   <button id="add13" class="bright13" title="把当前视角加入航线 · Enter">＋ 添加关键帧</button>
+   <button id="add13" class="bright13" title="Add the current view to the path · Enter">+ Add keyframe</button>
   </div>
-  <div id="track13" aria-label="关键帧"></div>
+  <div id="track13" aria-label="Keyframes"></div>
   <div id="frameEdit13" hidden>
-   <span id="pointer13"></span><button id="left13" title="关键帧前移">←</button><button id="right13" title="关键帧后移">→</button>
-   <button id="update13" title="用当前镜头与参数更新这一帧">更新此帧</button>
-   <select id="blend13" aria-label="过渡方式"><option value="move">飞向下一帧</option><option value="track">匀速推进</option><option value="cut">停留后切换</option><option value="splice">直接切镜</option></select>
-   <select id="timing13" aria-label="到下一帧用时"></select>
-   <div class="push13"></div><button id="drop13">移除</button>
+   <span id="pointer13"></span><button id="left13" title="Move frame earlier">←</button><button id="right13" title="Move frame later">→</button>
+   <button id="update13" title="Replace this keyframe with the current view and settings">Update frame</button>
+   <select id="blend13" aria-label="Transition"><option value="move">Fly to next</option><option value="track">Constant speed</option><option value="cut">Hold then cut</option><option value="splice">Cut</option></select>
+   <select id="timing13" aria-label="Time to next frame"></select>
+   <div class="push13"></div><button id="drop13">Remove</button>
   </div>
-  <div class="scrub13"><button id="go13" aria-label="播放航线"></button><input id="cursor13" class="scale13" type="range" min="0" max="1" step=".01" value="0" aria-label="航线播放进度"><output id="duration13"></output>
-   <button id="large13" aria-label="放映当前航线">放映</button>
+  <div class="scrub13"><button id="go13" aria-label="Play path"></button><input id="cursor13" class="scale13" type="range" min="0" max="1" step=".01" value="0" aria-label="Playback position"><output id="duration13"></output>
+   <button id="large13" aria-label="Screen this path">Screen</button>
   </div>
   <div id="status13" role="status"></div>
  </div>
 </div>
-<section id="screen13" aria-label="庭院放映" hidden>
+<section id="screen13" aria-label="Courtyard screening" hidden>
  <div class="movieHeader13">
-  <div class="movieName13"><strong id="pictureTitle13">庭院之间</strong><span id="pictureIndex13">THE INTERLACE</span></div>
-  <div><button id="goDrone13">接管飞行</button><button id="editFilm13">镜头工坊</button><button id="exitFilm13" title="退出放映 · Esc">退出</button></div>
+  <div class="movieName13"><strong id="pictureTitle13">Between Courtyards</strong><span id="pictureIndex13">THE INTERLACE</span></div>
+  <div><button id="goDrone13">Take control</button><button id="editFilm13">Camera Studio</button><button id="exitFilm13" title="Exit screening · Esc">Exit</button></div>
  </div>
  <div class="movieControls13">
   <span id="titleFilm13"></span>
   <div class="movieSeek13">
-   <button id="runFilm13" aria-label="暂停"></button>
+   <button id="runFilm13" aria-label="Pause"></button>
    <output id="currentFilm13">00:00</output>
    <div class="movieTrack13">
-    <input id="cursorFilm13" type="range" min="0" max="36" value="0" step=".01" aria-label="影片进度">
+    <input id="cursorFilm13" type="range" min="0" max="36" value="0" step=".01" aria-label="Film progress">
     <div id="chapterBars13"></div>
    </div>
-   <output id="totalFilm13">00:36</output><button id="muteFilm13" title="切换配乐 · L"></button>
-   <button id="fullFilm13" title="全屏 · F"></button>
+   <output id="totalFilm13">00:36</output><button id="muteFilm13" title="Toggle music · L"></button>
+   <button id="fullFilm13" title="Full screen · F"></button>
   </div>
  </div>
 </section>
 <div id="toast13" role="status" hidden></div>
-<button id="start14" title="沿入口步行至 226 号楼 · U" aria-label="播放回家的路 3 分钟">
- <svg viewBox="0 0 22 22" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M5 4.67Q5 2.7 6.89 3.7L18.3 10.1Q19.72 11 18.3 11.9L6.89 18.3Q5 19.3 5 17.33Z"/></svg>回家的路<span>03:00</span>
+<button id="start14" title="Walk from the entrance to Block 226 · U" aria-label="Play The Way Home, a three-minute walk">
+ <svg viewBox="0 0 22 22" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M5 4.67Q5 2.7 6.89 3.7L18.3 10.1Q19.72 11 18.3 11.9L6.89 18.3Q5 19.3 5 17.33Z"/></svg>The Way Home<span>03:00</span>
 </button>
-<button id="all14" aria-label="庭院地图和步行机位" title="按地图选庭院或步行机位"><svg viewBox="0 0 18 18"><rect x="2.5" y="2.5" width="5" height="5" rx="1.1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1.1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1.1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1.1"/></svg>八座庭院</button>
-<section id="journey14" hidden aria-label="回家的路，三分钟自由步行">
+<button id="all14" aria-label="Courtyards and walking views" title="Select a courtyard or a starting point"><svg viewBox="0 0 18 18"><rect x="2.5" y="2.5" width="5" height="5" rx="1.1"/><rect x="10.5" y="2.5" width="5" height="5" rx="1.1"/><rect x="2.5" y="10.5" width="5" height="5" rx="1.1"/><rect x="10.5" y="10.5" width="5" height="5" rx="1.1"/></svg>Courtyards</button>
+<section id="journey14" hidden aria-label="The Way Home, a three-minute interactive walk">
  <div id="stripe14">
-  <div id="brand14">The Interlace <span></span><b>回家的路</b></div>
-  <div class="routeOptions14">
-   <button id="plan14" title="沿途小地图" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5L9 2.8 15 5l6-2.2V19l-6 2.2L9 19l-6 2.2Z M9 3v16M15 5v16"/></svg>路线</button>
-   <button id="foley14" title="合成环境声 · N" aria-label="播放合成环境声" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="unmute14" d="M16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/><path class="mute14" d="m16 9 6 6m0-6-6 6"/></svg>环境声</button>
-   <button id="pic14" title="保存画面 · P" aria-label="保存画面"><svg viewBox="0 0 24 24"><path d="M5 6h3l2-3h4l2 3h3q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V9q0-3 3-3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
-   <button id="exit14" title="退出步行影片 · Esc" aria-label="退出步行影片"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div id="brand14">The Interlace <span></span><b>The Way Home</b></div>
+  <div class="routeOptions14"><a id="routeLocale" data-locale-link title="切换到中文" lang="zh-Hans" href="walk-zh.html">中文</a>
+   <button id="plan14" title="Walking map" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5L9 2.8 15 5l6-2.2V19l-6 2.2L9 19l-6 2.2Z M9 3v16M15 5v16"/></svg>Route</button>
+   <button id="foley14" title="Ambient sound · N" aria-label="Play ambient sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="unmute14" d="M16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/><path class="mute14" d="m16 9 6 6m0-6-6 6"/></svg>Sound</button>
+   <button id="pic14" title="Save image · P" aria-label="Save image"><svg viewBox="0 0 24 24"><path d="M5 6h3l2-3h4l2 3h3q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V9q0-3 3-3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+   <button id="exit14" title="Leave the walk · Esc" aria-label="Leave the walk"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </div>
  </div>
- <aside id="inset14" hidden><canvas id="mini14" width="460" height="580" aria-label="模拟路线与当前位置，图上方为模型北侧"></canvas><div><b id="meters14"></b><span>约 238 m</span></div></aside>
- <section id="deck14" aria-label="步行播放控制">
-  <div class="spot14"><button id="open14" aria-expanded="false" aria-controls="chapters14" title="选择路线章节 · 1 至 8"><span id="no14">01 / 08</span><strong id="where14"></strong><i id="local14"></i><svg viewBox="0 0 18 18"><path d="M3 12l6-6 6 6"/></svg></button><span id="how14">空格暂停　·　拖动画面环顾　·　H 隐藏</span></div>
+ <aside id="inset14" hidden><canvas id="mini14" width="460" height="580" aria-label="Route and current position. North is at the top of the map."></canvas><div><b id="meters14"></b><span>About 240 m</span></div></aside>
+ <section id="deck14" aria-label="Walking controls">
+  <div class="spot14"><button id="open14" aria-expanded="false" aria-controls="chapters14" title="Choose a chapter · 1 to 8"><span id="no14">01 / 08</span><strong id="where14"></strong><i id="local14"></i><svg viewBox="0 0 18 18"><path d="M3 12l6-6 6 6"/></svg></button><span id="how14">Space to pause · Drag to look around · H to hide</span></div>
   <div id="transport14">
-   <button id="play14" title="播放或暂停 · 空格" aria-label="暂停"><svg viewBox="0 0 24 24" class="status14"></svg></button>
+   <button id="play14" title="Play or pause · Space" aria-label="Pause"><svg viewBox="0 0 24 24" class="status14"></svg></button>
    <span id="elapsed14" class="code14">00:00</span>
-   <div id="ruler14"><div id="track14"><div id="notches14"></div></div><input id="seek14" type="range" min="0" max="180" step=".01" value="0" aria-label="步行进度"><label hidden for="seek14" id="seekLabel14"></label></div>
+   <div id="ruler14"><div id="track14"><div id="notches14"></div></div><input id="seek14" type="range" min="0" max="180" step=".01" value="0" aria-label="Walking progress"><label hidden for="seek14" id="seekLabel14"></label></div>
    <span class="code14">03:00</span>
-   <button id="speed14" title="循环调整速度，0.75× 到 2×">1×</button>
-   <button id="take14" title="从当前位置接管步行 · G 或 WASD"><svg viewBox="0 0 24 24"><circle cx="14.3" cy="4" r="1.9"/><path d="M4.5 12l2-4 5.5-1 4.3 5.8h4M12 7l-2.3 7.2 5 3.3.8 4.2M10 14l-2 5-4.7 2"/></svg>自己走</button>
+   <button id="speed14" title="Cycle through speeds from 0.75× to 2×">1×</button>
+   <button id="take14" title="Walk from here · G or WASD"><svg viewBox="0 0 24 24"><circle cx="14.3" cy="4" r="1.9"/><path d="M4.5 12l2-4 5.5-1 4.3 5.8h4M12 7l-2.3 7.2 5 3.3.8 4.2M10 14l-2 5-4.7 2"/></svg>Walk freely</button>
   </div>
-  <div id="chapters14" role="group" aria-label="按章节跳转" hidden></div>
+  <div id="chapters14" role="group" aria-label="Jump to a chapter" hidden></div>
  </section>
 </section>
-<button id="back14" hidden title="回到刚才的时间继续播放 · U">继续回家 <span></span> ▶</button>
+<button id="back14" hidden title="Continue from where you left off · U">Resume walk <span></span> ▶</button>
 
 <div id="stage10">
- <div id="sceneHolder10"><canvas id="scene" tabindex="0" aria-label="The Interlace 互动三维模型"></canvas></div>
+ <div id="sceneHolder10"><canvas id="scene" tabindex="0" aria-label="Interactive 3D model of The Interlace"></canvas></div>
  <div id="sweep10" hidden>
-  <div id="cut10"><img alt="对照底图" draggable="false" id="other10"></div>
-  <div class="pill10" id="L10">V1.3 模型</div><div class="pill10" id="R10">实时模型　V1.4</div>
+  <div id="cut10"><img alt="Comparison image" draggable="false" id="other10"></div>
+  <div class="pill10" id="L10">V1.3 model</div><div class="pill10" id="R10">Live model · V1.4</div>
   <div id="line10"><span><svg width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4L3 9l5 5M14 4l5 5-5 5"/></svg></span></div>
-  <input id="split10" type="range" min="0" max="1000" value="500" aria-label="拖动分隔线比较底图和实时渲染">
+  <input id="split10" type="range" min="0" max="1000" value="500" aria-label="Drag the divider to compare the still and live views">
  </div>
 </div>
-<section id="inspection10" hidden aria-label="两版模型对照">
+<section id="inspection10" hidden aria-label="Compare model versions">
  <div class="compareTop10">
-  <div class="check10"><strong>同机位对照</strong><span id="matchName10"></span></div>
-  <div class="seg10" id="compareViews10" aria-label="切换对照角度"></div>
-  <div class="right10"><button id="layout10" hidden>并排对照</button><button id="zoom10">看局部</button><button id="exit10" title="返回三维漫游 · Esc" aria-label="退出对照">×</button></div>
+  <div class="check10"><strong>Same viewpoint</strong><span id="matchName10"></span></div>
+  <div class="seg10" id="compareViews10" aria-label="Choose comparison view"></div>
+  <div class="right10"><button id="layout10" hidden>Side by side</button><button id="zoom10">Zoom in</button><button id="exit10" title="Return to 3D · Esc" aria-label="Close comparison">×</button></div>
  </div>
  <div class="compareFoot10">
-  <div class="seg10" id="source10" aria-label="模型对照"><span style="padding:0 12px;font-size:13px">V1.3　/　V1.4</span></div>
+  <div class="seg10" id="source10" aria-label="Compare models"><span style="padding:0 12px;font-size:13px">V1.3　/　V1.4</span></div>
   <div class="note10"><span id="note10"></span><small id="credit10"></small></div>
-  <div class="compareAction10"><button id="recenter10">分界线居中</button><button id="free10">进入此机位 ↗</button></div>
+  <div class="compareAction10"><button id="recenter10">Centre divider</button><button id="free10">Open view ↗</button></div>
  </div>
 </section>
-<section id="study12" hidden aria-label="借光 · 交互试镜">
+<section id="study12" hidden aria-label="Interactive lighting study">
  <div id="screen12" hidden>
   <canvas id="left12" aria-hidden="true"></canvas>
-  <div id="blade12"><span id="tagL12">关反弹</span><i><svg aria-hidden="true" viewBox="0 0 28 18"><path d="m10 4-5 5 5 5m8-10 5 5-5 5"/></svg></i><span id="tagR12">完整光照</span></div>
-  <input type="range" aria-label="左右拖动比较光照" id="wipe12" value="50" min="2" max="98" step=".25">
+  <div id="blade12"><span id="tagL12">No bounce</span><i><svg aria-hidden="true" viewBox="0 0 28 18"><path d="m10 4-5 5 5 5m8-10 5 5-5 5"/></svg></i><span id="tagR12">Full light</span></div>
+  <input type="range" aria-label="Drag to compare light" id="wipe12" value="50" min="2" max="98" step=".25">
  </div>
  <div class="top12">
-  <div class="brand12"><button id="back12" class="disc12" aria-label="返回建筑总览" title="返回建筑总览 · Esc" data-icon="back"></button><div><b>The Interlace</b><small>光影试镜　 /　 V1.4</small></div></div>
-  <div class="modes12" aria-label="光照对比">
-   <button id="old12" title="V1.1 光照参考" data-src="0">V1.1</button>
-   <button id="off12" title="只关反弹光，保留直射光与天空光 · J" data-src="1">关反弹</button>
-   <button id="on12" title="开启多次反弹光 · J" data-src="2">完整光照</button>
-   <button id="pair12" title="同帧左右对比 · D"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 1v18M5 10h2m6 0h2"/></svg>对比</button>
+  <div class="brand12"><button id="back12" class="disc12" aria-label="Back to overview" title="Back to overview · Esc" data-icon="back"></button><div><b>The Interlace</b><small>Lighting study / V1.4</small></div></div>
+  <div class="modes12" aria-label="Compare light">
+   <button id="old12" title="V1.1 lighting reference" data-src="0">V1.1</button>
+   <button id="off12" title="Keep direct sunlight and skylight only · J" data-src="1">No bounce</button>
+   <button id="on12" title="Enable multiple light bounces · J" data-src="2">Full light</button>
+   <button id="pair12" title="Compare the same frame · D"><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 1v18M5 10h2m6 0h2"/></svg>Compare</button>
   </div>
   <div class="controls12">
-   <button id="pilot12" class="go12" title="从此处开始手飞 · V"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M19 3 12 19l-2.3-7L3 9l16-6Z"/></svg>自由飞行</button>
-   <button id="native12" class="disc12" aria-label="高清显示，最高 4K">HD</button>
-   <button id="full12" class="disc12" aria-label="全屏" title="全屏 · F" data-icon="full"></button>
-   <button id="hide12" class="disc12" aria-label="纯净画面" title="纯净画面 · H" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 3l20 18M9 5.3q1.5-.4 3-.4c6 0 9.6 6 10 7.1a15 15 0 0 1-3.7 4.6M15.3 18.5q-1.5.7-3.3.7c-6 0-9.6-6.1-10-7.2a15 15 0 0 1 3.4-4.4m4.3 2.6a3 3 0 0 0 4.4 4.1"/></svg></button>
+   <button id="pilot12" class="go12" title="Start flying from here · V"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M19 3 12 19l-2.3-7L3 9l16-6Z"/></svg>Free flight</button>
+   <button id="native12" class="disc12" aria-label="High-resolution display, up to 4K">HD</button>
+   <button id="full12" class="disc12" aria-label="Full screen" title="Full screen · F" data-icon="full"></button>
+   <button id="hide12" class="disc12" aria-label="Clean view" title="Clean view · H" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 3l20 18M9 5.3q1.5-.4 3-.4c6 0 9.6 6 10 7.1a15 15 0 0 1-3.7 4.6M15.3 18.5q-1.5.7-3.3.7c-6 0-9.6-6.1-10-7.2a15 15 0 0 1 3.4-4.4m4.3 2.6a3 3 0 0 0 4.4 4.1"/></svg></button>
   </div>
  </div>
  <div class="bottom12">
@@ -976,91 +1062,91 @@ body.inspect #compareViews10 button{flex:none;padding-left:clamp(6px,.9vw,15px);
  </div>
  <div class="baseline12">
   <div class="inline12">
-   <button id="freeze12" title="暂停或播放水纹和树叶 · 空格"></button>
-   <button id="flow12" title="切换水光和湿面反射"><i></i>水光</button>
-   <button id="rays12" title="切换阳光在空气中的散射"><i></i>光束</button>
-   <button id="lamp12" title="开关手电，拖动改变方向 · T"><i></i>手电</button>
-   <button id="save12" title="导出当前画面或对比图 · P　按住 Shift 导出高清图" data-icon="shot" aria-label="导出图片"></button>
+   <button id="freeze12" title="Pause or play ripples and leaves · Space"></button>
+   <button id="flow12" title="Toggle caustics and wet reflections"><i></i>Caustics</button>
+   <button id="rays12" title="Toggle sunlight scattering in the air"><i></i>Rays</button>
+   <button id="lamp12" title="Toggle torch, drag to aim · T"><i></i>Torch</button>
+   <button id="save12" title="Save this view or comparison · P or Shift P for high resolution" data-icon="shot" aria-label="Save image"></button>
   </div>
   <span id="cue12" role="status"></span>
   <div class="day12">
-   <label for="range12">日照</label>
-   <input type="range" id="range12" min="415" max="1230" step="1" aria-label="新加坡日照时间" value="687">
+   <label for="range12">Sunlight</label>
+   <input type="range" id="range12" min="415" max="1230" step="1" aria-label="Solar time in Singapore" value="687">
    <output id="time12" for="range12">11:27</output>
-   <button id="reset12" data-icon="reset" aria-label="重置此机位的时间" title="重置时间 · R"></button>
+   <button id="reset12" data-icon="reset" aria-label="Reset time for this view" title="Reset time · R"></button>
   </div>
-  <div class="short12"><kbd>←</kbd><kbd>→</kbd> 机位 <kbd>J</kbd> 反弹光 <kbd>M</kbd> 穿越短片</div>
+  <div class="short12"><kbd>←</kbd><kbd>→</kbd> View <kbd>J</kbd> Bounce light <kbd>M</kbd> Fly-through</div>
  </div>
 </section>
 
-<div id="deck11" hidden role="region" aria-label="虚拟飞行">
+<div id="deck11" hidden role="region" aria-label="Virtual flight">
  <div class="flightTop11">
   <div class="flightName11">
-   <button id="back11" class="round11" title="返回原机位 · Esc" aria-label="返回原机位" data-i="back"></button>
-   <div><strong>The Interlace</strong><small id="kind11">穿 行　/　01:00</small></div>
+   <button id="back11" class="round11" title="Return to previous view · Esc" aria-label="Return to previous view" data-i="back"></button>
+   <div><strong>The Interlace</strong><small id="kind11">ONE TAKE / 01:00</small></div>
   </div>
   <div id="bearing11" class="manual11"><div id="compass11"></div><b id="heading11">N 000°</b></div>
   <div class="airActions11">
    <button class="bright11" id="change11"></button>
    <div class="pod11">
-    <button id="amb11" title="开关声音 · L" aria-label="开关声音" aria-pressed="false"></button>
-    <button id="image11" data-i="shot" title="存图 · P　按住 Shift 导出高清 PNG" aria-label="保存无界面画面"></button>
-    <button class="manual11" id="map11" title="航迹地图 · G" aria-label="航迹地图" aria-pressed="true" data-i="map"></button>
-    <button id="assist11" title="快捷键 · ?" aria-label="快捷键" aria-expanded="false" data-i="help"></button>
-    <button id="screen11" data-i="full" title="全屏 · F" aria-label="全屏"></button>
-    <button id="quiet11" title="隐藏界面 · H" data-i="hide" aria-label="隐藏界面"></button>
+    <button id="amb11" title="Toggle sound · L" aria-label="Toggle sound" aria-pressed="false"></button>
+    <button id="image11" data-i="shot" title="Save image · P or Shift P for high-resolution PNG" aria-label="Save image without controls"></button>
+    <button class="manual11" id="map11" title="Flight map · G" aria-label="Flight map" aria-pressed="true" data-i="map"></button>
+    <button id="assist11" title="Shortcuts · ?" aria-label="Shortcuts" aria-expanded="false" data-i="help"></button>
+    <button id="screen11" data-i="full" title="Full screen · F" aria-label="Full screen"></button>
+    <button id="quiet11" title="Hide controls · H" data-i="hide" aria-label="Hide controls"></button>
    </div>
   </div>
  </div>
  <div id="assistBox11" class="card11" hidden>
-  <div class="boxHead11"><b>飞行操作</b><button class="x11" data-i="close" aria-label="收起说明"></button></div>
-  <dl id="keys11"></dl><p>高度相对于模型平台。楼体、植物和日照均含推定，航线只供虚拟浏览。</p>
+  <div class="boxHead11"><b>Flight controls</b><button class="x11" data-i="close" aria-label="Close help"></button></div>
+  <dl id="keys11"></dl><p>Altitude is relative to the model platform. Buildings, planting and daylight include estimates. The route is for virtual flight only.</p>
  </div>
  <div class="cin11 transport11">
   <div class="cinRow11">
-   <button id="rolling11" class="bright11" title="暂停 / 继续 · 空格" aria-label="暂停或继续"></button>
-   <button id="again11" data-i="reset" title="从头开始 · R" aria-label="从头开始"></button>
+   <button id="rolling11" class="bright11" title="Pause or resume · Space" aria-label="Pause or resume"></button>
+   <button id="again11" data-i="reset" title="Restart · R" aria-label="Restart"></button>
    <div class="filmLabel11"><span id="filmTime11">00:00</span> <em>/</em> 01:00</div>
    <div class="chap11" id="chapter11" aria-live="off"></div>
    <span class="grow11"></span><span class="filmDate11">SGT <b id="skyTime11"></b></span>
-   <button id="rate11" title="播放速度">1×</button>
+   <button id="rate11" title="Speed">1×</button>
   </div>
   <div class="rail11">
-   <input id="seek11" type="range" min="0" step="0.01" max="60" value="0" aria-label="穿越进度（秒）">
+   <input id="seek11" type="range" min="0" step="0.01" max="60" value="0" aria-label="Flight time in seconds">
    <div id="segments11"></div>
   </div>
  </div>
  <div class="manual11 data11">
   <div id="chart11">
-   <canvas id="plan11" width="480" height="356" aria-label="模型俯视图与飞行轨迹"></canvas>
+   <canvas id="plan11" width="480" height="356" aria-label="Plan view and flight path"></canvas>
    <span id="location11"></span>
   </div>
   <div class="manualPanel11">
    <div id="stations11" class="card11" hidden>
-    <div class="boxHead11"><b>飞到航线机位</b><button class="x11" data-i="close" aria-label="关闭机位"></button></div>
-    <div id="points11"></div><small>保留当前光线和天气</small>
+    <div class="boxHead11"><b>Fly to a viewpoint</b><button class="x11" data-i="close" aria-label="Close viewpoints"></button></div>
+    <div id="points11"></div><small>Keep the current light and weather</small>
    </div>
    <div id="lightBox11" class="card11" hidden>
-    <div class="boxHead11"><b id="clock11"></b><button class="x11" data-i="close" aria-label="关闭日照设置"></button></div>
-    <input type="range" min="0" max="1439" step="1" id="sunDial11" aria-label="新加坡模拟时间">
-    <div id="quick11"><button data-hour="450">清晨</button><button data-hour="650">日间</button><button data-hour="1103">日落</button><button data-hour="1169">蓝调</button></div>
-    <label>天气<select id="cloud11"></select></label>
+    <div class="boxHead11"><b id="clock11"></b><button class="x11" data-i="close" aria-label="Close daylight settings"></button></div>
+    <input type="range" min="0" max="1439" step="1" id="sunDial11" aria-label="Simulated time in Singapore">
+    <div id="quick11"><button data-hour="450">Dawn</button><button data-hour="650">Day</button><button data-hour="1103">Sunset</button><button data-hour="1169">Blue hour</button></div>
+    <label>Weather<select id="cloud11"></select></label>
    </div>
-   <div id="readings11" aria-label="飞行数据">
-    <div><small>平台高度</small><span id="height11"></span><em>m</em></div>
-    <div><small>速度</small><span id="speed11"></span><em>m/s</em></div>
-    <div><small>俯仰</small><span id="tilt11"></span><em>°</em></div>
-    <div><small>焦距</small><span id="lens11"></span><em>mm</em></div>
+   <div id="readings11" aria-label="Flight data">
+    <div><small>Altitude</small><span id="height11"></span><em>m</em></div>
+    <div><small>Speed</small><span id="speed11"></span><em>m/s</em></div>
+    <div><small>Pitch</small><span id="tilt11"></span><em>°</em></div>
+    <div><small>Focal length</small><span id="lens11"></span><em>mm</em></div>
    </div>
    <div id="drive11" class="pod11">
-    <button id="docks11" aria-expanded="false" title="切换飞行机位 · 1–8">机位</button>
-    <button id="pace11" title="切换航速 · T">巡航</button>
-    <button id="home11" title="回到起飞点 · R">返航</button>
-    <button id="hour11" aria-expanded="false" title="调整光线与天气" class="bright11"></button>
+    <button id="docks11" aria-expanded="false" title="Switch flight view · 1–8">View</button>
+    <button id="pace11" title="Change speed · T">Cruise</button>
+    <button id="home11" title="Return to take-off · R">Return</button>
+    <button id="hour11" aria-expanded="false" title="Adjust light and weather" class="bright11"></button>
    </div>
   </div>
  </div>
- <div class="manual11 flightHint11"><span><kbd>WASD</kbd> 移动</span><span><kbd>Q</kbd> 降 <kbd>E</kbd> 升</span><span>拖动环顾</span><span>滚轮变焦</span><span><kbd>⇧</kbd> 加速</span><span><kbd>空格</kbd> 刹停</span></div>
+ <div class="manual11 flightHint11"><span><kbd>WASD</kbd> Move</span><span><kbd>Q</kbd> Down <kbd>E</kbd> Up</span><span>Drag to look</span><span>Scroll to zoom</span><span><kbd>⇧</kbd> Boost</span><span><kbd>Space</kbd> Brake</span></div>
  <div id="notch11" class="manual11" aria-hidden="true"></div>
 </div>
 <div id="toast11" aria-live="polite" role="status" hidden></div>
@@ -1068,69 +1154,69 @@ body.inspect #compareViews10 button{flex:none;padding-left:clamp(6px,.9vw,15px);
 <header>
  <div class="headline10"><svg width="42" height="44" viewBox="0 0 50 52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
  <path d="M3 18L36 5l11 5v7L14 30 3 25z M3 18l11 5 33-13M14 23v7M12 29l-9 4v7l11 5 33-13v-7l-10-4M3 33l11 5 33-13M14 38v7M23 27l11 5M15 30l10 4"/>
- </svg><div><b>The Interlace</b><span>回家的路　 /　 SINGAPORE　V1.4</span></div></div>
- <div class="tools10">
-<button id="open12" title="打开光影试镜 · I"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5"/><path d="M10 0v3m0 14v3M0 10h3m14 0h3M3 3l2 2m10 10 2 2M3 17l2-2M15 5l2-2M10 5v10"/></svg>光影试镜</button>
-<div class="launch11" aria-label="步行与飞行">
- <button id="movie11" title="播放 60 秒连续穿越 · M" aria-label="播放一分钟穿越"><svg width="17" height="20" viewBox="0 0 20 20"><path d="M5.5 3.7c0-1 .78-1.4 1.54-.91l10.2 6.25c.84.49.84 1.42 0 1.92L7.04 17.2c-.76.48-1.54.1-1.54-.9z" fill="currentColor"/></svg>穿越短片<span>01:00</span></button>
- <button id="free11" title="从这个机位进入自由飞行 · V"><svg width="19" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M19.5 2.5 12 19.8l-2.52-7.29L2.2 10Z"/></svg>自由飞行</button>
+ </svg><div><b>The Interlace</b><span>THE WAY HOME / SINGAPORE V1.4</span></div></div>
+ <div class="tools10"><a id="switch14" data-locale-link title="切换到中文" lang="zh-Hans" hreflang="zh-Hans" href="walk-zh.html">中文</a>
+<button id="open12" title="Open the lighting study · I"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5"/><path d="M10 0v3m0 14v3M0 10h3m14 0h3M3 3l2 2m10 10 2 2M3 17l2-2M15 5l2-2M10 5v10"/></svg>Lighting study</button>
+<div class="launch11" aria-label="Walk and fly">
+ <button id="movie11" title="Play the 60-second continuous flight · M" aria-label="Play one-minute flight"><svg width="17" height="20" viewBox="0 0 20 20"><path d="M5.5 3.7c0-1 .78-1.4 1.54-.91l10.2 6.25c.84.49.84 1.42 0 1.92L7.04 17.2c-.76.48-1.54.1-1.54-.9z" fill="currentColor"/></svg>Fly-through<span>01:00</span></button>
+ <button id="free11" title="Fly from this view · V"><svg width="19" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M19.5 2.5 12 19.8l-2.52-7.29L2.2 10Z"/></svg>Free flight</button>
 </div>
 
-  <button id="inspect10" title="V1.3 与实时模型对照 · C"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 1v18M4 12l3-3 2 2M12 9l4 4"/></svg>版本对照</button>
+  <button id="inspect10" title="Compare V1.3 with the live model · C"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 1v18M4 12l3-3 2 2M12 9l4 4"/></svg>Compare</button>
   <div class="row pill glass toolbar">
-   <button class="ic" id="save10" title="保存当前画面 · P　按住 Shift 导出高清 PNG" aria-label="保存无界面画面"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 6h3l2-3h4l2 3h3q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V9q0-3 3-3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
-   <button class=ic id=sound aria-label=环境音 title="合成环境音" aria-pressed=false></button><button class=ic id=layers aria-label=建筑分层 title="建筑分层与画质"></button><button class=ic id=views aria-label=庭院地图 title="八座庭院与架空层"></button><button class=ic id=info aria-label=操作说明 title="操作与模型说明"></button><button class=ic id=hideUI aria-label=隐藏界面 title="隐藏界面 · H"></button>
+   <button class="ic" id="save10" title="Save image · P or Shift P for high-resolution PNG" aria-label="Save image without controls"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 6h3l2-3h4l2 3h3q3 0 3 3v8q0 3-3 3H5q-3 0-3-3V9q0-3 3-3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+   <button class=ic id=sound aria-label="Ambience" title="Synthesised ambient sound" aria-pressed=false></button><button class=ic id=layers aria-label="Layers" title="Layers and quality"></button><button class=ic id=views aria-label="Courtyard map" title="Eight courtyards and covered walks"></button><button class=ic id=info aria-label="Help" title="Controls and model notes"></button><button class=ic id=hideUI aria-label="Hide controls" title="Hide controls · H"></button>
   </div>
  </div>
 </header>
 <div id=focusname hidden class=glass></div><div hidden><select id=ver><option value=5>06</option></select><span id=vmark></span></div>
-<aside id=layersMenu class=menu hidden><h2>Superlevels　建筑分层</h2><div class="row between entry"><label for=level>显示至 <b id=lc>24</b> 层</label><input id=level type=range min=1 max=4 step=1 value=4></div>
-<div class="row between entry"><label for=explode>拉开层间距</label><input id=explode type=range min=0 max=38 step=1 value=0></div>
-<div hidden><label for=mark>隐藏场外标记</label><input type=checkbox id=mark></div>
-<div class="row between entry"><label for=mono>建筑白模</label><input type=checkbox id=mono></div>
-<div class="row between entry"><label for=veg>场地植被</label><input type=checkbox id=veg checked></div>
-<div class="row between entry"><label for=quality>精细阴影与抗锯齿</label><input type=checkbox id=quality checked></div>
-<div class="row between entry"><label for=indirect>环境遮蔽与反弹光 · G</label><input type=checkbox id=indirect checked></div>
-<div class="row between entry"><label for=mirror>水面倒影与窗玻璃反射</label><input type=checkbox id=mirror checked></div>
-<div class="row between entry"><label for=torch>步行手电 · F</label><input type=checkbox id=torch></div>
+<aside id=layersMenu class=menu hidden><h2>Building layers</h2><div class="row between entry"><label for=level>Show up to <b id=lc>24</b> floors</label><input id=level type=range min=1 max=4 step=1 value=4></div>
+<div class="row between entry"><label for=explode>Separate layers</label><input id=explode type=range min=0 max=38 step=1 value=0></div>
+<div hidden><label for=mark>Hide off-site markers</label><input type=checkbox id=mark></div>
+<div class="row between entry"><label for=mono>White model</label><input type=checkbox id=mono></div>
+<div class="row between entry"><label for=veg>Planting</label><input type=checkbox id=veg checked></div>
+<div class="row between entry"><label for=quality>Fine shadows and antialiasing</label><input type=checkbox id=quality checked></div>
+<div class="row between entry"><label for=indirect>Occlusion and bounce light · G</label><input type=checkbox id=indirect checked></div>
+<div class="row between entry"><label for=mirror>Water and glass reflections</label><input type=checkbox id=mirror checked></div>
+<div class="row between entry"><label for=torch>Walking torch · F</label><input type=checkbox id=torch></div>
 <p class=small id=stats></p></aside>
-<aside id=viewsMenu class=menu hidden><h2>Eight courtyards　八座庭院</h2><div class="atlas14"><div id="base14"><canvas id=map width=620 height=408></canvas><div id="extras14"></div></div><div id=dest></div></div>
-<div class="entry row"><button id="sidecam">226 端面</button><button id="northcam">北侧全景</button><button id="deckcam">俯瞰泳池</button></div>
-<div class="entry" id=passages><b>架空通道</b><div class=row><button id="courtgap1">220 – 218</button><button id="courtgap2">188 – 198</button></div></div><p class=small>点图中字母或下方缩略图切换，再按 G 到地面。标高和路径按照片及总图推定。</p></aside>
-<aside class=menu id=infoMenu hidden><h2>回家的路　<span style="font-weight:400">V1.4</span></h2>
-<p><b>回家的路</b>　U 出发。空格暂停，左右方向键跳过五秒，数字 1 到 8 选章节。按 G 或 WASD 自己走，再按 G 返回原位，U 继续。N 切换合成环境声。全程为公共空间模拟路线，终点选在 226 号楼下。</p><p><b>九个视角</b>　按 1 到 9 切换。按 X 与 V1.2 比对，按 C 对比 V1.3 与 V1.4。点八座庭院选择地点。按 G 到地面步行，再按 G 返回。</p>
-<p><b>镜头工坊</b>　K 进入，移动镜头后可以调焦、保存机位、编排航线和导出。机位默认保存在当前浏览器，迁移时请导出文件。</p>
-<p><b>庭院与街区</b>　八座庭院按航拍、总图和景观设计师的说明重建。周边建筑按公开地图建模。303 栋中 7 栋有高度、122 栋按层数换算，其余按类型估高。可返回<a href="./#views">浏览 28 个机位</a>，也可以查看<a href="./#about">资料来源</a>。</p>
-<p><b>光影试镜</b>　按 I 看泳池附近六个机位。J 单独开关漫反射，D 同帧对比。V 可从试镜机位接管飞行，Esc 返回。</p>
-<p><b>空中穿行</b>　按 M 播放一分钟航线，按 V 接管。WASD 水平移动，E 升 Q 降，拖动环顾，滚轮变焦。Esc 返回原机位。<br>飞行净空按模型估算，不能用于实地导航。</p>
-<p>拖动旋转，滚轮拉近，按住 Shift 拖动平移。进入楼梯、游戏丘、屋顶花园和仰望机位后，拖动可以原地环视。其他对照机位可按住 Option 或 Alt 拖动环视。步行时可用 WASD 或方向键移动，按 Shift 加速。</p>
-<p>点右下角时间可调整日期和天气，或进入光影试镜。打开「锁定光线」后可用相同时间看不同机位。导览从南侧入口出发，拖动画面即可接管。</p>
-<p>按 C 进入版本对照，按 1–8 或 [ ] 切换机位，Z 看局部。拖动分隔线比较两侧。四幅竖图可并排看。数字 1 至 9 和 0 可直接切换十个机位。按 Esc 回到原机位。</p>
-<p>P 存图　·　Shift + P 导出高清 PNG<br>H 隐藏界面　·　R 鸟瞰<br>G 在此步行　·　C 版本对照</p>
-<p><b>模型依据</b>　31 个楼体，186 条逐层记录，91 条有同层平面。其余参考邻层或相近体块。部分外挑阳台按立面照片修正。标高、材质、开窗、植物与灯光仍有推定。</p>
-<p><b>场景时间</b>　按新加坡时区计算日照，机位日期用于模拟光线。天气与窗灯均为演示，不表示真实住户状态。</p>
-<small>建筑　OMA / Ole Scheeren<br>建模参考摄影　Iwan Baan · <a href="https://buro-os.com/projects/the-interlace" target="_blank" rel="noreferrer">Büro Ole Scheeren 项目页</a><br>底图　© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> · ODbL<br>个人建筑研究 · 桌面网页版</small></aside>
+<aside id=viewsMenu class=menu hidden><h2>Eight courtyards</h2><div class="atlas14"><div id="base14"><canvas id=map width=620 height=408></canvas><div id="extras14"></div></div><div id=dest></div></div>
+<div class="entry row"><button id="sidecam">Block 226</button><button id="northcam">North view</button><button id="deckcam">Above pool</button></div>
+<div class="entry" id=passages><b>Underpass</b><div class=row><button id="courtgap1">220 – 218</button><button id="courtgap2">188 – 198</button></div></div><p class=small>Select a letter on the map or a thumbnail below. Press G to walk. Heights and paths are estimates from photographs and the site plan.</p></aside>
+<aside class=menu id=infoMenu hidden><h2>The Way Home　<span style="font-weight:400">V1.4</span></h2>
+<p><b>The Way Home</b>　Press U to start. Space pauses, the arrow keys skip five seconds and 1–8 select a chapter. Use G or WASD to walk on your own. Press G to return and U to resume. N toggles the synthesised ambience. This simulated walk follows shared paths to the base of Block 226.</p><p><b>Nine views</b>　Press 1–9 to change viewpoints. X switches to V1.2 and C compares V1.3 and V1.4. Choose a place in Courtyards, press G to walk and G again to return.</p>
+<p><b>Camera Studio</b>　Press K to adjust focus, save a view, plan a flight and export it. Views are stored in this browser. Export your project to move it to another device.</p>
+<p><b>Gardens and neighbourhood</b>　Aerial images, plans and notes from the landscape architects informed the eight courtyards. The surroundings use public maps. Of 303 neighbouring buildings, 7 had recorded heights and 122 had floor counts. The rest use estimates by building type. <a href="./#views">Browse 28 views</a> or see the <a href="./#about">sources</a>.</p>
+<p><b>Lighting study</b>　Press I for six views around the pool. J toggles bounce light, D compares a single frame and V lets you take control of the flight. Press Esc to return.</p>
+<p><b>Flight</b>　Press M for a one-minute flight and V to take control. Move with WASD, rise with E and descend with Q. Drag to look around and scroll to zoom. Press Esc to return.<br>Flight clearances are estimates for this model only. Do not use them for navigation.</p>
+<p>Drag to orbit, scroll to zoom or hold Shift while dragging to pan. In the stairs, Play Hills, roof garden and upward views, drag to look around in place. In other comparison views, hold Option or Alt and drag. When walking, use WASD or the arrow keys. Hold Shift to speed up.</p>
+<p>Select the clock at bottom right to change the date or weather and open the lighting study. Lock the light to keep the same conditions between views. The tour starts at the south entrance. Drag to take control.</p>
+<p>Press C to compare versions. Use [ and ] to change views or press 1–9 and 0 for all ten. Z zooms in. Drag the divider to compare the two sides. Four portrait views also support side-by-side display. Press Esc to return.</p>
+<p>P to save · Shift P for high-resolution PNG<br>H to hide controls · R for aerial view<br>G to walk · C to compare</p>
+<p><b>Model sources</b>　The 31 blocks have 186 floor records. Plans cover 91 of those floors. The remaining floors follow adjacent levels or similar blocks. Façade photographs helped correct balcony depths. Heights, materials, openings, planting and lights still include estimates.</p>
+<p><b>Scene time</b>　Sun angles use Singapore time. The dates simulate lighting. The weather and lit windows are illustrative and reveal nothing about residents.</p>
+<small>Architecture by OMA / Ole Scheeren<br>Photography reference by Iwan Baan · <a href="https://buro-os.com/projects/the-interlace" target="_blank" rel="noreferrer">Büro Ole Scheeren project</a><br>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> · ODbL<br>Independent architectural study · Desktop edition</small></aside>
 <footer>
  <div id="tip" role="status" hidden></div>
  <div class="filmstrip10">
-  <div class="kicker10"><span id="caption"></span><i></i><button id="pin10" aria-pressed="false" title="开启后，切换机位时保留日期、时间和天气">锁定光线</button></div>
-  <div id="shots10" aria-label="场景机位"></div>
+  <div class="kicker10"><span id="caption"></span><i></i><button id="pin10" aria-pressed="false" title="Keep the date, time and weather as you change views">Lock light</button></div>
+  <div id="shots10" aria-label="Viewpoints"></div>
  </div>
  <section class="nav">
   <div class="hint" id="hint"></div>
   <div class="row pill glass" id="nav">
-   <button id=overview>鸟瞰</button><button id=plan>总图</button><button id=poolview>泳池</button><button id=facade>立面</button>
-   <button id=walking>步行</button><button id=tour title="原有 85 秒步行导览">导览</button>
-   <button id=shine aria-expanded=false><span id="read10">19:09</span><span id="cloud10">晴朗</span><svg width="13" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 9l5-5 5 5"/></svg></button>
-   <button class=ic id=reset title=复位 aria-label=复位></button>
+   <button id=overview>Aerial</button><button id=plan>Plan</button><button id=poolview>Pool</button><button id=facade>Façade</button>
+   <button id=walking>Walk</button><button id=tour title="Original 85-second walking tour">Tour</button>
+   <button id=shine aria-expanded=false><span id="read10">19:09</span><span id="cloud10">Clear</span><svg width="13" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 9l5-5 5 5"/></svg></button>
+   <button class=ic id=reset title="Reset" aria-label="Reset"></button>
   </div>
  </section>
-<section class="clock glass" id=clock><button id=shut aria-label=收起>×</button><div class="row between"><div class=bigtime id=hh>17:00</div><input id=date type=date min="2000-01-01" max="2099-12-31" aria-label="新加坡日期"><button id=now title="现在" style="padding:4px 7px;font-size:12px">现在</button><button class=ic id=play aria-label=播放日照 title=播放日照></button></div><div class="row slider"><input type=range id=hour min=0 max=1439 step=1 value=1020 aria-label="新加坡时间"></div><div class="row between ticks"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div><div class="row" style="margin-top:6px"><button class=quick id="morning">上午</button><button class=quick id=midday10>正午</button><button class=quick id=gold10>傍晚</button><button class=quick id="sunsets">暮色</button><button class=quick id=evening10>夜景</button></div><div class="row between status"><span id=sunangle></span><select id=weather aria-label=天气><option value=0>晴朗</option><option value=1>多云</option><option value=2>阵雨</option><option value=3>雨后</option></select></div></section></footer>
-<div id=joystick><div id=stick></div></div><button id=restore class="ic glass" hidden title=显示界面 aria-label=显示界面></button>
-<div id=load><div class="launchShare"><small>THE WAY HOME　/　3D</small>
-<strong>The Interlace</strong><i id="stepShare">正在准备场景</i><progress id="size14" value="0" max="1"></progress>
+<section class="clock glass" id=clock><button id=shut aria-label="Collapse">×</button><div class="row between"><div class=bigtime id=hh>17:00</div><input id=date type=date min="2000-01-01" max="2099-12-31" aria-label="Singapore date"><button id=now title="Now" style="padding:4px 7px;font-size:12px">Now</button><button class=ic id=play aria-label="Play daylight" title="Play daylight"></button></div><div class="row slider"><input type=range id=hour min=0 max=1439 step=1 value=1020 aria-label="Singapore time"></div><div class="row between ticks"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div><div class="row" style="margin-top:6px"><button class=quick id="morning">Morning</button><button class=quick id=midday10>Noon</button><button class=quick id=gold10>Evening</button><button class=quick id="sunsets">Dusk</button><button class=quick id=evening10>Night</button></div><div class="row between status"><span id=sunangle></span><select id=weather aria-label="Weather"><option value=0>Clear</option><option value=1>Cloudy</option><option value=2>Showers</option><option value=3>After rain</option></select></div></section></footer>
+<div id=joystick><div id=stick></div></div><button id=restore class="ic glass" hidden title="Show controls" aria-label="Show controls"></button>
+<div id=load><div class="launchShare"><small>THE WAY HOME　/　3D</small><a id="loadLocale" data-locale-link lang="zh-Hans" href="walk-zh.html">中文</a>
+<strong>The Interlace</strong><i id="stepShare">Preparing the scene</i><progress id="size14" value="0" max="1"></progress>
 <span id="received14"></span><p id=error></p>
-<a href="./#film">← 返回图册看影片</a><button id="forceShare" hidden>继续进入 3D</button><button onclick="location.reload()" id="tryShare" hidden>重新载入</button>
+<a href="./#film">← Back to film</a><button id="forceShare" hidden>Continue in 3D</button><button onclick="location.reload()" id="tryShare" hidden>Reload</button>
 </div></div>
 <script src="model/three.js"></script>
-<script src="model/viewer.js"></script></body></html>
+<script src="model/viewer.js?v=14b"></script></body></html>

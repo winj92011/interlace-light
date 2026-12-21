@@ -1,6 +1,11 @@
 'use strict';
 const $=id=>document.getElementById(id),all=s=>Array.from(document.querySelectorAll(s));
-const data=JSON.parse($('payload').textContent),pad=n=>String(n).padStart(2,'0');
+const book=JSON.parse($('payload').textContent);
+let english=document.documentElement.lang==='en';
+const copy=(en,zh)=>english?en:zh;
+const viewer=()=>copy('walk.html','walk-zh.html');
+const data={...book.entries[copy('en','zh')],plan:book.plan};
+const pad=n=>String(n).padStart(2,'0');
 const pressed=(el,val)=>el.setAttribute('aria-pressed',String(val));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const phone=matchMedia('(max-width: 920px), (pointer: coarse) and (max-width:1199px)').matches;
@@ -30,13 +35,31 @@ function turn(d){
   if(n!==serial)return;
   $('scene').src=buf.src;$('scene').alt='The Interlace · '+data.places[key][0];
   $('heroPlace').textContent=data.places[key][0];$('heroCount').textContent=pad(cover+1)+' / 05';
-  $('world').href='walk.html?view='+key;animateIn($('scene'))
+  $('world').href=viewer()+'?view='+key;animateIn($('scene'))
  };
  buf.src='images/'+key+'.webp';
 }
 $('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
 swipe(document.querySelector('.hero'),turn);
-const movie=$('movie'),route=data.plan,chapters=data.chapters,plan=$('plan');
+const movie=$('movie'),route=data.plan,plan=$('plan');
+let chapters=data.chapters;
+const captions=$('captions');
+// WebKit also exposes the film's embedded chapters as a third, hidden text track.
+const subtitleTracks=()=>Array.from(movie.querySelectorAll('track[kind="subtitles"]'),el=>el.track);
+function setCaptions(show){
+ const lang=copy('en','zh-Hans');
+ subtitleTracks().forEach(t=>t.mode=show&&t.language===lang?'showing':'disabled');
+ syncCaptions()
+}
+function syncCaptions(){
+ const on=subtitleTracks().some(t=>t.mode==='showing');
+ pressed(captions,on);
+ const label=on?copy('Hide captions','隐藏沿途字幕'):copy('Show captions','显示沿途字幕');
+ captions.title=label;captions.setAttribute('aria-label',label)
+}
+captions.onclick=()=>setCaptions(captions.getAttribute('aria-pressed')!=='true');
+movie.textTracks.addEventListener('change',syncCaptions);
+syncCaptions();
 const coords=v=>v.map(x=>x[0]+','+x[1]).join(' ');
 const paths=route.path,origins=paths.map(q=>q[0]+','+q[1]);
 function draw(){
@@ -49,8 +72,8 @@ function draw(){
  svg+=`<g stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="${origins.join(' ')}" stroke="#e4f0df" stroke-width="1.8" stroke-dasharray="2 3"/>
  <polyline id="trail" stroke="#dafa9b" stroke-width="2.8"/></g>`;
  for(const c of chapters){const [x,y]=paths[Math.round(c[0]*6)];svg+=`<circle cx="${x}" cy="${y}" r="2.95" fill="#e5fab4" stroke="#143931" stroke-width=".6"/>`}
- svg+=`<text x="-50" y="6">226</text><text x="-76" y="-5">剧场广场</text><text x="36" y="43">中央广场</text>
- <text x="48" y="91">落客区</text><text x="-4" y="122">入口</text>
+ svg+=`<text x="-50" y="6">226</text><text x="-76" y="-5">${copy('Theatre Plaza','剧场广场')}</text><text x="36" y="43">${copy('Central Square','中央广场')}</text>
+ <text x="48" y="91">${copy('Drop-off','落客区')}</text><text x="-4" y="122">${copy('Gate','入口')}</text>
  <text x="-65" y="152" class="road" transform="rotate(-5 -65 152)">DEPOT ROAD</text>
  <g id="pointer"><path d="M0 0 -11 -20 Q0 -25 11 -20Z" fill="#d8f99d" opacity=".48"/>
  <path d="M0 -12 5 5 0 3 -5 5Z" fill="#f4ffd2" stroke="#163d31" stroke-width="1.15"/></g>`;
@@ -77,7 +100,7 @@ function mark(t){
  }
  const [east,north,yaw]=p.map((v,k)=>v+a*(q[k]-v));
  $('pointer').setAttribute('transform','translate('+east+' '+north+') rotate('+yaw+')');
- $('enterAt').href='walk.html?route='+Math.min(179.99,point).toFixed(3)+'&pause';
+ $('enterAt').href=viewer()+'?route='+Math.min(179.99,point).toFixed(3)+'&pause';
 }
 function run(){
  cancelAnimationFrame(frame);
@@ -89,10 +112,10 @@ function selectMode(next){
  mode=next;
  for(const b of all('[data-level]'))pressed(b,b.dataset.level===mode);
  const image=mode==='still';
- movie.hidden=image;$('stillImage').hidden=!image;$('slow').hidden=true;
+ captions.disabled=image;movie.hidden=image;$('stillImage').hidden=!image;$('slow').hidden=true;
  $('screenPlay').hidden=image||!!movie.getAttribute('src');
  $('mediaFile').href=image?$('stillImage').src:urlFor(mode);
- $('mediaFile').innerHTML=(image?'单独打开图片':'单独打开影片')+svgIcon('out');
+ $('mediaFile').innerHTML=(image?copy('Open image','单独打开图片'):copy('Open video','单独打开影片'))+svgIcon('out');
 }
 function see(i){
  ++revision;movie.pause();cancelAnimationFrame(frame);
@@ -124,11 +147,15 @@ function go(t){
   let j=0;while(j<7&&chapters[j+1][0]<=t+.0001)j++;see(j)
  }else openMovie(t,true)
 }
+function makeChapters(){
+$('chapters').replaceChildren();
 for(const [i,c]of chapters.entries()){
  const b=document.createElement('button');
  b.innerHTML=`<img src="images/walk${i+1}-s.webp" alt="" width="640" height="360" loading="lazy"><span class="time">${tc(c[0])}</span>${c[2]}`;
  b.setAttribute('aria-label',tc(c[0])+' '+c[1]+' · '+c[2]);b.onclick=()=>go(c[0]);$('chapters').append(b);
 }
+}
+makeChapters();
 plan.addEventListener('click',e=>{
  const matrix=plan.getScreenCTM();if(!matrix)return;
  const a=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
@@ -159,20 +186,21 @@ for(const e of ['playing','pause','timeupdate','seeked','ended'])movie.addEventL
 movie.onclick=()=>{if(!movie.controls)openMovie(point,true)};
 movie.onplay=()=>{$('screenPlay').hidden=true;$('slow').hidden=true};
 movie.onerror=()=>{if(mode!=='still'&&movie.getAttribute('src')){$('slow').hidden=false;$('screenPlay').hidden=true}};
-document.addEventListener('click',e=>{if(e.target.closest('a[target="_blank"], header a, #sharing, #share')&&!e.target.closest('a[href="#film"]'))movie.pause()});
+document.addEventListener('click',e=>{if(e.target.closest('a[target="_blank"], header nav a, header .brand, #sharing, #share')&&!e.target.closest('a[href="#film"]'))movie.pause()});
 selectMode(mode);mark(0);
 
 
 const box=$('lightbox'),keys=data.groups.flatMap(g=>g[1]);
 let slide=0,category=0;
-function present(k){
+function present(k,refresh=false){
  slide=wrap(k,keys.length);
  const key=keys[slide],[name,en,foot,desc]=data.places[key];
  $('full').src='images/'+key+'.webp';$('full').alt=name+' / '+en;
  $('imgTitle').textContent=name;
  $('imgIndex').textContent=pad(slide+1)+' / 28　 '+en.toUpperCase();
  $('imgDesc').textContent=desc;
- $('goView').href='walk.html?view='+key;$('goWalk').href='walk.html?view='+key+'&walk=1';$('goWalk').hidden=!foot;
+ $('goView').href=viewer()+'?view='+key;$('goWalk').href=viewer()+'?view='+key+'&walk=1';$('goWalk').hidden=!foot;
+ if(refresh)return;
  if(!box.open){movie.pause();box.showModal()}
  animateIn($('full'))
 }
@@ -184,14 +212,17 @@ function album(i){
   const [name,en]=data.places[key],b=document.createElement('button');
   b.innerHTML=`<figure><img src="images/${key}-s.webp" width="640" height="360" loading="lazy" alt="">${svgIcon('out')}</figure><strong>${name}</strong><span lang="en">${en}</span>`;
   b.onclick=()=>present(keys.indexOf(key));b.dataset.scene=key;
-  b.setAttribute('aria-label','放大查看'+name);
+  b.setAttribute('aria-label',copy('Enlarge ','放大查看')+name);
   $('gallery').append(b);
  }
 }
+function makeGroups(){
+$('groups').replaceChildren();
 for(const [i,[title,list]]of data.groups.entries()){
  const b=document.createElement('button');b.innerHTML=title+'<span>'+pad(list.length)+'</span>';b.onclick=()=>album(i);$('groups').append(b);
 }
-album(0);
+}
+makeGroups();album(0);
 box.addEventListener('keydown',e=>{
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();present(slide+(e.key==='ArrowRight'?1:-1))}
 });
@@ -205,9 +236,11 @@ swipe($('full'),d=>present(slide+d));
 const split=$('split'),slider=$('slider');
 split.oninput=()=>{
  slider.style.setProperty('--split',split.value+'%');
- split.setAttribute('aria-valuetext','左侧 V1.3 占 '+split.value+'%')
+ split.setAttribute('aria-valuetext',copy('V1.3 on the left, ','左侧 V1.3 占 ')+split.value+'%')
 };
+let pairIndex=0;
 function compare(i){
+ pairIndex=i;
  const [name,text]=data.pairs[i];
  const tall=i>=4&&i<=7;
  slider.classList.toggle('tall',tall);slider.parentElement.classList.toggle('tallWell',tall);
@@ -219,11 +252,14 @@ function compare(i){
  Array.from($('pairs').children).forEach((b,k)=>pressed(b,i===k));
  split.value=50;split.oninput()
 }
+function makePairs(){
+$('pairs').replaceChildren();
 for(const [i,[name]]of data.pairs.entries()){
  const b=document.createElement('button');b.textContent=name;b.onclick=()=>compare(i);$('pairs').append(b)
 }
-compare(0);
-const canonical=document.querySelector('link[rel=canonical]').href;
+}
+makePairs();compare(0);
+let canonical=document.querySelector('link[rel=canonical]').href;
 const shareEl=$('sharing'),field=$('shareLink');let fade;
 function toast(message){
  clearTimeout(fade);$('notice').textContent=message;fade=setTimeout(()=>{$('notice').textContent=''},2800)
@@ -243,16 +279,88 @@ async function copyUrl(){
   shareDialog();field.focus();field.select();field.setSelectionRange(0,field.value.length);
   try{ok=document.execCommand('copy')}catch{}
  }
- if(!ok){field.focus();field.select();$('copy').textContent='长按链接复制';return}
- shareEl.close();toast('已复制分享链接')
+ if(!ok){field.focus();field.select();$('copy').textContent=copy('Hold the link to copy','长按链接复制');return}
+ shareEl.close();toast(copy('Link copied','已复制分享链接'))
 }
 $('copy').onclick=$('sendDesk').onclick=copyUrl;
 if(navigator.share){
  const btn=$('native');btn.hidden=false;
  btn.onclick=async()=>{
   try{
-   await navigator.share({title:'The Interlace · 回家的路',text:'三分钟，走进新加坡 The Interlace 的空中庭院。',url:canonical});shareEl.close()
+   await navigator.share({title:document.querySelector('[property="og:title"]').content,text:document.querySelector('[name="twitter:description"]').content,url:canonical});shareEl.close()
   }catch(e){if(e.name!=='AbortError'){btn.hidden=true;field.select()}}
  }
 }
+
+
+// Retain the media element, map position and selected view during a language change.
+const localeLinks=Array.from($('language').querySelectorAll('a'));
+const baseURL=document.querySelector('link[hreflang="en"]').href;
+const address=()=>baseURL+copy('','zh.html');
+const staticLabels=[];
+{
+ const dictionary=new Map(Object.entries(book.labels).map(([zh,en])=>[copy(en,zh),[en,zh]]));
+ const attrNames=['content','aria-label','alt','title','placeholder'];
+ const add=(node,attr)=>{
+  const original=attr?node.getAttribute(attr):node.nodeValue;
+  const key=original.trim();
+  const pair=dictionary.get(key);
+  if(!pair)return;
+  staticLabels.push(()=>{
+   const v=original.replace(key,copy(...pair));
+   if(attr)node.setAttribute(attr,v);else node.nodeValue=v
+  });
+ };
+ // Map stable DOM text only. The gallery, plan, captions and player have state of their own.
+ const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
+ const generated='script,style,svg text,textarea,#chapters,#groups,#gallery,#pairs,#pairNote,#pairTitle,#where,#stop,#what,#heroPlace,.enHero,#mediaFile,track,noscript';
+ while(walker.nextNode()){
+  const t=walker.currentNode;
+  if(!t.parentElement.closest(generated))add(t,null)
+ }
+ for(const n of all('meta[content], [title], [alt], [placeholder], [aria-label]')){
+  if(n.parentElement?.closest('#gallery,#groups,#pairs,#chapters'))continue;
+  for(const a of attrNames)if(n.hasAttribute(a))add(n,a)
+ }
+}
+function setBookLanguage(useEnglish,write=true){
+ if(english===useEnglish)return;
+ const header=document.querySelector('header'),v=header.offsetHeight+3;
+ const place=all('.hero,main>section,#about').find(section=>section.getBoundingClientRect().bottom>v);
+ const top=place?.getBoundingClientRect().top;
+ const amount=split.value,at=point,heldStation=station;
+ english=useEnglish;
+ document.documentElement.lang=copy('en','zh-Hans');
+ Object.assign(data,book.entries[copy('en','zh')]);chapters=data.chapters;
+ for(const update of staticLabels)update();
+ localeLinks.forEach((a,k)=>a.setAttribute('aria-current',english===(k===0)?'page':'false'));
+ $('heroPlace').textContent=data.places[covers[cover]][0];
+ $('scene').alt='The Interlace · '+$('heroPlace').textContent;
+ document.querySelectorAll('a[href^="walk"]').forEach(a=>a.href=viewer()+a.search+a.hash);
+ draw();makeChapters();station=lastIdx=-1;
+ if(mode==='still')see(heldStation);
+ else{
+  mark(at);
+  $('mediaFile').innerHTML=copy('Open video','单独打开影片')+svgIcon('out')
+ }
+ makeGroups();album(category);makePairs();compare(pairIndex);split.value=amount;split.oninput();
+ if($('full').hasAttribute('src'))present(slide,true);
+ const subtitles=subtitleTracks();
+ if(subtitles.some(t=>t.mode==='showing'))setCaptions(true);else syncCaptions();
+ canonical=address();
+ field.value=canonical;field.defaultValue=canonical;
+ $('sharing').querySelector('img').src=copy('qr.svg','qr-zh.svg');
+ document.querySelector('link[rel=canonical]').href=canonical;
+ document.querySelector('[property="og:url"]').content=canonical;
+ document.querySelector('[property="og:locale"]').content=copy('en_SG','zh_CN');
+ document.querySelector('[property="og:locale:alternate"]').content=copy('zh_CN','en_SG');
+ $('notice').textContent='';
+ if(write)history.replaceState(null,'',copy('./','zh.html')+location.search+location.hash);
+ if(place&&Math.abs(place.getBoundingClientRect().top-top)>2)window.scrollBy({top:place.getBoundingClientRect().top-top,behavior:'instant'})
+}
+localeLinks.forEach((link,i)=>link.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();setBookLanguage(i===0);
+}));
+window.addEventListener('popstate',()=>setBookLanguage(!location.pathname.endsWith('/zh.html'),false));
 
