@@ -167,3 +167,27 @@ html[lang=en] .filters button{letter-spacing:.005em}
 html[lang=en] h2{text-wrap:balance}
 @media(max-width:360px){.seg button{padding:6px 11px}#captions{padding:0 10px}}
 
+
+/* The new story lives next to the three-minute walk, in both languages. */
+.featureFilm{display:flex;align-items:center;gap:13px;width:fit-content;max-width:100%;margin-top:20px;padding:0 14px 0 12px;min-height:46px;border-left:2px solid #ffda9d;background:linear-gradient(90deg,rgba(10,29,25,.86),rgba(10,29,25,.57));border-radius:0 6px 6px 0;text-shadow:0 1px 3px #09282244;color:white;transition:background-color .2s}
+.premiere{color:#ffdda5;letter-spacing:.11em;font-size:12px;font-weight:650;white-space:nowrap}
+html[lang=en] .premiere{text-transform:uppercase;font-size:11px}
+.featureFilm strong{font-weight:550;font-size:16px;line-height:1.32}
+.featureFilm time{font:550 12px/1.2 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:#e0ebdd}
+.featureFilm svg{width:18px;height:18px;transition:transform .25s;flex-shrink:0}
+.featureFilm:hover,.featureFilm:focus-visible{background-color:#09261f}
+.featureFilm:hover svg{transform:translateX(3px)}
+@media(max-width:620px){
+ .featureFilm{gap:9px;min-height:44px;padding:0 10px;margin-top:14px}
+ .featureFilm strong{font-size:14px}
+ .featureFilm time{font-size:11px}
+ .premiere,html[lang=en] .premiere{font-size:10px;letter-spacing:.065em}
+ .featureFilm svg{width:15px;height:15px}
+ .heroText,html[lang=en] .heroText{padding-bottom:83px}
+}
+@media(max-width:370px){
+ .featureFilm{gap:7px;padding:0 7px}
+ .featureFilm strong{font-size:13px}
+ .featureFilm svg{display:none}
+}
+@media(max-height:540px) and (min-width:621px){.featureFilm{margin-top:11px}}

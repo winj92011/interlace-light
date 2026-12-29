@@ -335,6 +335,7 @@ function setBookLanguage(useEnglish,write=true){
  for(const update of staticLabels)update();
  localeLinks.forEach((a,k)=>a.setAttribute('aria-current',english===(k===0)?'page':'false'));
  $('heroPlace').textContent=data.places[covers[cover]][0];
+ $('featureLink').setAttribute('href',copy('../film/','../film/zh.html'));
  $('scene').alt='The Interlace · '+$('heroPlace').textContent;
  document.querySelectorAll('a[href^="walk"]').forEach(a=>a.href=viewer()+a.search+a.hash);
  draw();makeChapters();station=lastIdx=-1;
@@ -362,5 +363,19 @@ localeLinks.forEach((link,i)=>link.addEventListener('click',e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  e.preventDefault();setBookLanguage(i===0);
 }));
+// A film chapter can open an existing gallery view, without requesting the desktop mesh.
+{
+ const linkKey=new URLSearchParams(location.search).get('still');
+ const at=keys.indexOf(linkKey);
+ if(at>=0){
+  album(data.groups.findIndex(g=>g[1].includes(linkKey)));
+  present(at);
+  box.addEventListener('close',()=>{
+   const url=new URL(location.href);url.searchParams.delete('still');url.hash='views';
+   history.replaceState(null,'',url);
+   $('views').scrollIntoView({behavior:'instant'});
+  },{once:true});
+ }
+}
 window.addEventListener('popstate',()=>setBookLanguage(!location.pathname.endsWith('/zh.html'),false));
 
