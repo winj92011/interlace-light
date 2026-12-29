@@ -191,3 +191,16 @@ html[lang=en] .premiere{text-transform:uppercase;font-size:11px}
  .featureFilm svg{display:none}
 }
 @media(max-height:540px) and (min-width:621px){.featureFilm{margin-top:11px}}
+
+/* Two independent film pages. The original walk stays in the player above. */
+.filmShelf{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3.4vw,60px);margin-top:clamp(24px,3.2vw,56px);border-top:1px solid #bfcbbf;padding-top:clamp(20px,2.4vw,40px)}
+.filmShelf a{display:grid;align-items:center;gap:clamp(14px,1.7vw,30px);grid-template-columns:32% 1fr 22px;color:#153b32;line-height:1.2}
+.filmShelf small{color:#57705d;font:520 11px/1.4 ui-monospace,monospace;letter-spacing:.065em;text-transform:uppercase}
+.filmShelf strong{display:block;font:normal clamp(18px,1.75vw,32px)/1.2 var(--serif);margin:7px 0;letter-spacing:-.018em;text-wrap:balance}
+html[lang=zh-Hans] .filmShelf strong{letter-spacing:.02em;font-weight:580}
+.filmShelf time{color:#597366;font:520 12px/1.25 ui-monospace,monospace}
+.filmShelf img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:filter .22s}
+.filmShelf a:hover img{filter:brightness(1.12)}.filmShelf a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.filmShelf svg{width:21px;height:21px}
+@media(max-width:850px){.filmShelf{grid-template-columns:1fr}.filmShelf a{grid-template-columns:min(33%,188px) 1fr 20px}.filmShelf small,.filmShelf time{font-size:10px}.filmShelf strong{margin:4px 0}}
+@media(max-width:370px){.filmShelf a{grid-template-columns:30% 1fr 15px;gap:10px}.filmShelf strong{font-size:16px}.filmShelf svg{width:16px}}

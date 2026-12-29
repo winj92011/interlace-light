@@ -335,7 +335,8 @@ function setBookLanguage(useEnglish,write=true){
  for(const update of staticLabels)update();
  localeLinks.forEach((a,k)=>a.setAttribute('aria-current',english===(k===0)?'page':'false'));
  $('heroPlace').textContent=data.places[covers[cover]][0];
- $('featureLink').setAttribute('href',copy('../film/','../film/zh.html'));
+ for(const id of ['featureLink','secondFilm'])$(id).setAttribute('href',copy('../film2/','../film2/zh.html'));
+ $('firstFilm').setAttribute('href',copy('../film/','../film/zh.html'));
  $('scene').alt='The Interlace · '+$('heroPlace').textContent;
  document.querySelectorAll('a[href^="walk"]').forEach(a=>a.href=viewer()+a.search+a.hash);
  draw();makeChapters();station=lastIdx=-1;
