@@ -335,7 +335,9 @@ function setBookLanguage(useEnglish,write=true){
  for(const update of staticLabels)update();
  localeLinks.forEach((a,k)=>a.setAttribute('aria-current',english===(k===0)?'page':'false'));
  $('heroPlace').textContent=data.places[covers[cover]][0];
- for(const id of ['featureLink','secondFilm'])$(id).setAttribute('href',copy('../film2/','../film2/zh.html'));
+ $('secondFilm').setAttribute('href',copy('../film2/','../film2/zh.html'));
+ const collection=[["../series/","../series/zh.html"],["../series/downstairs.html","../series/downstairs-zh.html"],["../series/structure.html","../series/structure-zh.html"],["../series/roof-gardens.html","../series/roof-gardens-zh.html"],["../series/shade.html","../series/shade-zh.html"],["../series/sky.html","../series/sky-zh.html"]];
+ for(const link of all('a[data-collection]'))link.setAttribute('href',copy(...collection[Number(link.dataset.collection)]));
  $('firstFilm').setAttribute('href',copy('../film/','../film/zh.html'));
  $('scene').alt='The Interlace · '+$('heroPlace').textContent;
  document.querySelectorAll('a[href^="walk"]').forEach(a=>a.href=viewer()+a.search+a.hash);

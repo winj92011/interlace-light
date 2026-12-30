@@ -1,0 +1,423 @@
+1
+00:00:00,456 --> 00:00:02,040
+Meet me downstairs.
+
+2
+00:00:02,066 --> 00:00:03,552
+Where would you wait?
+
+3
+00:00:04,356 --> 00:00:06,779
+By that pool? Good.
+
+4
+00:00:07,036 --> 00:00:09,594
+You're there. So am I.
+
+5
+00:00:09,886 --> 00:00:12,527
+Our map pins almost touch.
+
+6
+00:00:12,936 --> 00:00:15,165
+So why can't we see each other?
+
+7
+00:00:16,236 --> 00:00:18,132
+I'll wait by these loungers.
+
+8
+00:00:18,206 --> 00:00:20,832
+You take the path down by the railing.
+
+9
+00:00:22,506 --> 00:00:23,675
+Stop.
+
+10
+00:00:23,816 --> 00:00:26,357
+Where did all that water go?
+
+11
+00:00:27,046 --> 00:00:28,902
+Cut the model in half.
+
+12
+00:00:29,336 --> 00:00:31,791
+Here's the pool beside my chair.
+
+13
+00:00:32,606 --> 00:00:36,944
+You're one level down, by
+the glass wall of the clubhouse.
+
+14
+00:00:38,256 --> 00:00:39,536
+Keep walking.
+
+15
+00:00:39,698 --> 00:00:42,980
+Now a slab of concrete
+sits right between us.
+
+16
+00:00:43,006 --> 00:00:44,747
+If you send me your location,
+
+17
+00:00:44,836 --> 00:00:47,521
+our two dots almost touch.
+
+18
+00:00:48,076 --> 00:00:51,774
+In real life we're nearly
+a full storey apart.
+
+19
+00:00:52,424 --> 00:00:55,538
+This is The Interlace, in Singapore.
+
+20
+00:00:55,784 --> 00:00:59,236
+I used public drawings,
+photos and a little help from AI
+
+21
+00:00:59,262 --> 00:01:00,942
+to build a model of it.
+
+22
+00:01:01,214 --> 00:01:03,102
+Then I got stuck.
+
+23
+00:01:03,166 --> 00:01:06,458
+With all these blocks
+pointing different ways,
+
+24
+00:01:06,484 --> 00:01:08,244
+where do the lifts go?
+
+25
+00:01:09,374 --> 00:01:10,492
+Take one block.
+
+26
+00:01:10,518 --> 00:01:14,438
+Six storeys, about 70 metres long.
+
+27
+00:01:14,464 --> 00:01:16,277
+Put the lift in the middle.
+
+28
+00:01:17,644 --> 00:01:20,765
+Now turn the next block 60 degrees.
+
+29
+00:01:20,994 --> 00:01:23,877
+Our lift goes straight into thin air.
+
+30
+00:01:24,954 --> 00:01:26,428
+Slide it over.
+
+31
+00:01:26,644 --> 00:01:28,586
+Where the blocks overlap,
+
+32
+00:01:28,894 --> 00:01:31,951
+there's room for both
+the lift and the stairs.
+
+33
+00:01:32,144 --> 00:01:33,658
+That's the core.
+
+34
+00:01:34,924 --> 00:01:38,346
+Now the numbers
+on the drawings make sense.
+
+35
+00:01:38,534 --> 00:01:42,084
+Count the horizontal blocks. 31.
+
+36
+00:01:42,344 --> 00:01:45,942
+Count the vertical cores. Just 23.
+
+37
+00:01:46,354 --> 00:01:49,408
+Four blocks make 24 storeys.
+
+38
+00:01:50,131 --> 00:01:54,568
+Yet one lift lobby often serves
+just three or four homes.
+
+39
+00:01:54,594 --> 00:01:57,648
+A long block, a short walk.
+
+40
+00:01:57,964 --> 00:02:00,849
+The architect calls it a vertical village.
+
+41
+00:02:01,034 --> 00:02:04,048
+Down here, the blocks frame courtyards.
+
+42
+00:02:04,074 --> 00:02:06,981
+Up there, roofs become gardens.
+
+43
+00:02:07,494 --> 00:02:09,303
+But how would you find me?
+
+44
+00:02:09,564 --> 00:02:11,164
+Let's start at the gate.
+
+45
+00:02:11,404 --> 00:02:13,517
+Forget the numbers for a minute.
+
+46
+00:02:14,024 --> 00:02:15,795
+See what you remember.
+
+47
+00:02:16,584 --> 00:02:18,611
+Follow the covered path.
+
+48
+00:02:19,474 --> 00:02:21,587
+Three round skylights.
+
+49
+00:02:22,040 --> 00:02:25,518
+One turn, and the sky opens up.
+
+50
+00:02:25,754 --> 00:02:27,568
+This is Central Square.
+
+51
+00:02:27,594 --> 00:02:30,307
+See how the water leads all
+the way to that building?
+
+52
+00:02:30,424 --> 00:02:33,679
+A little further in,
+there's Theatre Plaza.
+
+53
+00:02:33,864 --> 00:02:36,291
+Curved benches around a circle.
+
+54
+00:02:36,784 --> 00:02:39,952
+One turn brings you into a bamboo grove.
+
+55
+00:02:40,024 --> 00:02:43,790
+Another courtyard, and
+you're on stepping stones.
+
+56
+00:02:44,014 --> 00:02:47,258
+Eight courtyards, each
+with a different feel.
+
+57
+00:02:47,374 --> 00:02:49,298
+Once you recognise yours,
+
+58
+00:02:49,324 --> 00:02:52,047
+a short path leads you home.
+
+59
+00:02:54,135 --> 00:02:56,148
+We're back at Central Square.
+
+60
+00:02:56,478 --> 00:02:58,658
+There's a clubhouse under that pool.
+
+61
+00:02:58,989 --> 00:03:01,169
+So what's under the garden next to it?
+
+62
+00:03:02,276 --> 00:03:05,333
+Past the glass wall and up a few steps,
+
+63
+00:03:05,476 --> 00:03:07,068
+we're back in a garden.
+
+64
+00:03:07,274 --> 00:03:10,500
+See those circles? Are they flower beds?
+
+65
+00:03:10,526 --> 00:03:13,482
+At the Lotus Pond,
+even the stepping stones
+
+66
+00:03:13,508 --> 00:03:15,495
+have to curve around them.
+
+67
+00:03:16,586 --> 00:03:19,521
+When I built the model,
+I could just draw a circle
+
+68
+00:03:19,547 --> 00:03:20,871
+and fill it in.
+
+69
+00:03:20,976 --> 00:03:22,952
+Looked fine from above.
+
+70
+00:03:23,146 --> 00:03:26,111
+But watch what happens
+when we go underneath.
+
+71
+00:03:27,226 --> 00:03:28,856
+Let's lift the garden.
+
+72
+00:03:29,016 --> 00:03:31,510
+There's an entire car park below it.
+
+73
+00:03:31,626 --> 00:03:34,756
+Some of these circles are
+real openings in the slab.
+
+74
+00:03:34,846 --> 00:03:36,987
+They bring in daylight and air.
+
+75
+00:03:37,146 --> 00:03:39,601
+Even trees grow through them.
+
+76
+00:03:40,276 --> 00:03:43,712
+Up here, a hole is
+something to walk around.
+
+77
+00:03:43,926 --> 00:03:46,638
+Down there, you can step out of your car
+
+78
+00:03:46,664 --> 00:03:48,606
+and see the sky.
+
+79
+00:03:49,296 --> 00:03:52,093
+Now look at these two balconies.
+
+80
+00:03:53,506 --> 00:03:55,267
+Watch that dividing wall.
+
+81
+00:03:55,406 --> 00:03:58,223
+The lower balcony sticks out on the right.
+
+82
+00:03:58,476 --> 00:04:01,950
+One floor up, the edge shifts to the left.
+
+83
+00:04:02,246 --> 00:04:04,855
+What about neighbours on the same floor?
+
+84
+00:04:05,136 --> 00:04:06,818
+Can they see each other?
+
+85
+00:04:07,436 --> 00:04:10,910
+I put out two chairs. Let's take a seat.
+
+86
+00:04:11,650 --> 00:04:12,750
+Sit down.
+
+87
+00:04:12,776 --> 00:04:14,930
+The wall hides your neighbour.
+
+88
+00:04:15,096 --> 00:04:18,357
+What if I move a metre
+closer to the railing?
+
+89
+00:04:18,616 --> 00:04:19,880
+There you are.
+
+90
+00:04:20,026 --> 00:04:21,882
+You can see me too.
+
+91
+00:04:24,016 --> 00:04:27,508
+From the air, it looks
+like a pile of blocks.
+
+92
+00:04:27,656 --> 00:04:30,274
+1,040 homes.
+
+93
+00:04:30,556 --> 00:04:31,813
+But if you were coming over,
+
+94
+00:04:31,839 --> 00:04:34,551
+I wouldn't send you this view.
+
+95
+00:04:35,506 --> 00:04:37,876
+I'd send you a voice message.
+
+96
+00:04:39,586 --> 00:04:41,457
+Hey, you're here?
+
+97
+00:04:41,656 --> 00:04:43,598
+Follow the covered path.
+
+98
+00:04:43,976 --> 00:04:46,359
+Go past the three skylights.
+
+99
+00:04:46,606 --> 00:04:50,186
+When you see the pool,
+stay at the top of the steps.
+
+100
+00:04:50,336 --> 00:04:52,038
+See those loungers?
+
+101
+00:04:52,286 --> 00:04:53,800
+I'm right there.
