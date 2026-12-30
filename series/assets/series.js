@@ -6,6 +6,11 @@
   const t = (a,b)=>zh ? a : b
   const film = $('.screen video')
   const launch = $('.launch')
+  const cover=on=>{
+    launch.hidden=!on
+    film.controls=!on
+    film.classList.toggle('before-play',on)
+  }
   const play = () => {
     const pending=film.play()
     if(pending) pending.catch(()=>{if(film.paused&&!film.error) cover(true)})
@@ -17,11 +22,6 @@
       tr.mode='hidden'
       for(const r of rows) tr.addCue(new VTTCue(r.a,r.b,r.text))
       tr.mode=zh?'disabled':'showing'
-    }
-    const cover=on=>{
-      launch.hidden=!on
-      film.controls=!on
-      film.classList.toggle('before-play',on)
     }
     cover(true)
     launch.onclick=play
